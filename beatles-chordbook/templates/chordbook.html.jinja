@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{ content.title }} — Beatles Chordbook</title>
+<style>
+  @page {
+    size: A5;
+    margin: 22mm 16mm 22mm 16mm;
+    @bottom-center { content: counter(page); font-family: 'EB Garamond', Georgia, serif; font-size: 9pt; color: #666; }
+  }
+  :root {
+    --ink: #1c1c1c;
+    --muted: #6b6b6b;
+    --rule: #c9a24b;
+    --paper: #fdfaf3;
+    --accent: #7a1f1f;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: 'EB Garamond', Georgia, 'Times New Roman', serif;
+    color: var(--ink);
+    background: var(--paper);
+    font-size: 11.2pt;
+    line-height: 1.55;
+  }
+  h1, h2, h3 { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; letter-spacing: 0.02em; }
+  .title-page {
+    text-align: center;
+    padding-top: 18mm;
+  }
+  .title-page .kicker {
+    text-transform: uppercase;
+    letter-spacing: 0.3em;
+    font-size: 10pt;
+    color: var(--muted);
+  }
+  .title-page h1 {
+    font-size: 30pt;
+    margin: 6pt 0 2pt 0;
+  }
+  .title-page .subtitle {
+    font-size: 13pt;
+    color: var(--muted);
+    font-style: italic;
+    margin-bottom: 14pt;
+  }
+  .meta-table {
+    display: inline-block;
+    text-align: left;
+    margin-top: 10pt;
+    font-size: 10.5pt;
+  }
+  .meta-table div { margin: 2pt 0; }
+  .meta-table b { color: var(--accent); }
+  hr.gold {
+    border: none;
+    border-top: 1.4pt solid var(--rule);
+    width: 40%;
+    margin: 16pt auto;
+  }
+  section.chapter { page-break-before: always; }
+  section.chapter:first-of-type { page-break-before: auto; }
+  h2.section-head {
+    font-size: 15pt;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    border-bottom: 1pt solid var(--rule);
+    padding-bottom: 4pt;
+    margin-top: 0;
+  }
+  h3 { font-size: 12.5pt; margin-bottom: 3pt; }
+  p { margin: 6pt 0; text-align: justify; }
+  .section-block { margin-bottom: 10pt; }
+  .section-block .label {
+    font-weight: 700;
+    color: var(--accent);
+    font-size: 10pt;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+  .chords-line {
+    font-size: 12.5pt;
+    letter-spacing: 0.02em;
+    margin-top: 2pt;
+  }
+  .chords-line .chord { font-weight: 700; }
+  .chords-line .sep { color: var(--muted); padding: 0 4pt; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 9.3pt;
+    margin: 8pt 0 14pt 0;
+  }
+  th, td { border-bottom: 0.5pt solid #ddd; padding: 3pt 5pt; text-align: left; }
+  th { color: var(--accent); text-transform: uppercase; font-size: 8pt; letter-spacing: 0.06em; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .conf-hedge { color: #a35b00; font-style: italic; }
+  ul.devices { list-style: none; padding-left: 0; }
+  ul.devices li {
+    padding: 5pt 0;
+    border-bottom: 0.5pt dotted #ccc;
+  }
+  ul.devices .dtype {
+    font-weight: 700;
+    color: var(--accent);
+    display: inline-block;
+    min-width: 150pt;
+  }
+  .badge {
+    display: inline-block;
+    font-size: 8pt;
+    padding: 1pt 5pt;
+    border-radius: 3pt;
+    background: #eee;
+    color: #555;
+    margin-left: 4pt;
+  }
+  .steal-item { margin-bottom: 12pt; page-break-inside: avoid; }
+  .steal-item h3 { color: var(--accent); }
+  .diagram-grid {
+    display: block;
+  }
+  .diagram-card {
+    display: inline-block;
+    vertical-align: top;
+    border: 0.5pt solid #ddd;
+    padding: 4pt;
+    margin: 0 6pt 6pt 0;
+    background: white;
+    width: 92pt;
+    break-inside: avoid;
+  }
+  .diagram-card svg { width: 100%; height: auto; display: block; }
+  .qa-block { margin-bottom: 10pt; }
+  .qa-block .q { font-weight: 700; font-style: italic; color: var(--accent); }
+  .source-note {
+    font-size: 9.5pt;
+    color: var(--muted);
+    border-top: 0.5pt solid var(--rule);
+    padding-top: 8pt;
+    margin-top: 10pt;
+  }
+  .no-data { color: var(--muted); font-style: italic; }
+</style>
+</head>
+<body>
+
+<div class="title-page">
+  <div class="kicker">Beatles Chordbook — Volume 1</div>
+  <h1>{{ content.title.upper() }}</h1>
+  <div class="subtitle">by {{ content.artist }}</div>
+  <hr class="gold">
+  <div class="meta-table">
+    {% if content.album %}<div><b>Album:</b> {{ content.album }}</div>{% endif %}
+    {% if content.writer %}<div><b>Writer:</b> {{ content.writer }}</div>{% endif %}
+    <div><b>Key:</b> {{ content.key_summary }}</div>
+    <div><b>Duration:</b> {{ fmt_time(content.duration) }}</div>
+  </div>
+</div>
+
+<section class="chapter">
+  <h2 class="section-head">Harmonic Overview</h2>
+  <p>{{ content.prose.basic_language }}</p>
+</section>
+
+<section class="chapter">
+  <h2 class="section-head">Chord Progression</h2>
+  <p class="no-data">Chord symbols and timings as transcribed in the source chord-annotation data.</p>
+  {% for block in content.sections %}
+  <div class="section-block">
+    <div class="label">{{ block.name.replace('_',' ').title() }} &middot; {{ fmt_time(block.start) }}&ndash;{{ fmt_time(block.end) }}</div>
+    <div class="chords-line">
+      {% if block.rows %}
+        {% for r in block.rows %}<span class="chord">{{ r.symbol }}</span>{% if not loop.last %}<span class="sep">&middot;</span>{% endif %}{% endfor %}
+      {% else %}
+        <span class="no-data">(no chords)</span>
+      {% endif %}
+    </div>
+  </div>
+  {% endfor %}
+</section>
+
+<section class="chapter">
+  <h2 class="section-head">Roman Numerals</h2>
+  <table>
+    <thead><tr><th class="num">Time</th><th>Chord</th><th>Numeral</th><th class="num">Conf.</th><th>Function</th><th>Section</th></tr></thead>
+    <tbody>
+    {% for block in content.sections %}{% for r in block.rows %}
+      <tr>
+        <td class="num">{{ fmt_time(r.start) }}</td>
+        <td>{{ r.symbol }}</td>
+        <td class="{{ 'conf-hedge' if r.confidence < 0.95 else '' }}">{{ r.roman_numeral }}</td>
+        <td class="num">{{ '%.2f'|format(r.confidence) if r.confidence < 0.95 else '&mdash;'|safe }}</td>
+        <td>{{ r.function.replace('_',' ') }}</td>
+        <td>{{ block.name }}</td>
+      </tr>
+    {% endfor %}{% endfor %}
+    </tbody>
+  </table>
+</section>
+
+<section class="chapter">
+  <h2 class="section-head">Harmonic Devices</h2>
+  {% if content.devices %}
+  <ul class="devices">
+    {% for g in content.devices %}
+    <li>
+      <span class="dtype">{{ g.device_type.value.replace('_',' ').title() }}</span>
+      {{ g.example.confidence_label() }}
+      {% if g.count > 1 %}<span class="badge">&times;{{ g.count }}</span>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="no-data">No harmonic devices were detected in the source chord data.</p>
+  {% endif %}
+</section>
+
+<section class="chapter">
+  <h2 class="section-head">Unusual Chords</h2>
+  {% if content.unusual %}
+  <ul class="devices">
+    {% set seen = [] %}
+    {% for r in content.unusual %}
+      {% if r.symbol not in seen %}
+        {% set _ = seen.append(r.symbol) %}
+        <li><span class="dtype">{{ r.symbol }}</span> ({{ r.roman_numeral }}) &mdash; confidence {{ '%.2f'|format(r.confidence) }}</li>
+      {% endif %}
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="no-data">No chords fell outside the plain diatonic set.</p>
+  {% endif %}
+</section>
+
+<section class="chapter">
+  <h2 class="section-head">Unusual Chords &mdash; Diagrams</h2>
+  <p class="no-data">
+    Generated programmatically from standard-tuning fretboard geometry (see
+    <code>analysis/diagrams.py</code>), not copied from any chord-chart source.
+    Voicings are shown in root position; the song's actual bass note for a
+    given occurrence may differ (see Chord Progression).
+  </p>
+  {% if content.diagrams %}
+  <div class="diagram-grid">
+    {% for d in content.diagrams %}
+    <div class="diagram-card">
+      {{ d.svg | safe }}
+    </div>
+    {% endfor %}
+  </div>
+  {% else %}
+  <p class="no-data">No diagrams were generated.</p>
+  {% endif %}
+</section>
+
+<section class="chapter">
+  <h2 class="section-head">What to Steal</h2>
+  <p class="no-data">Reusable harmonic ideas generalized to any key &mdash; not a transcription exercise.</p>
+  {% for tech in content.steal %}
+  <div class="steal-item">
+    <h3>{{ loop.index }}. {{ tech.title }}</h3>
+    <p>{{ tech.body }}</p>
+  </div>
+  {% endfor %}
+</section>
+
+<section class="chapter">
+  <h2 class="section-head">Further Analysis</h2>
+  {% for question, answer in content.prose.sections() %}
+  <div class="qa-block">
+    <div class="q">{{ question }}</div>
+    <p>{{ answer }}</p>
+  </div>
+  {% endfor %}
+</section>
+
+<section class="chapter">
+  <h2 class="section-head">Source / Methodology</h2>
+  <p>{{ content.sources_note }}</p>
+  <p class="source-note">
+    Every chord shown in this chapter originates from the source chord-annotation data; the roman
+    numerals, harmonic-device labels, and analysis prose are derived from those chords by this
+    project's analysis engine. Interpretations with confidence below 0.95 are marked as
+    <span class="conf-hedge">possible</span> rather than asserted as fact.
+  </p>
+</section>
+
+</body>
+</html>

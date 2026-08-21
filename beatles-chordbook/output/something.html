@@ -1,0 +1,1750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Something — Beatles Chordbook</title>
+<style>
+  @page {
+    size: A5;
+    margin: 22mm 16mm 22mm 16mm;
+    @bottom-center { content: counter(page); font-family: 'EB Garamond', Georgia, serif; font-size: 9pt; color: #666; }
+  }
+  :root {
+    --ink: #1c1c1c;
+    --muted: #6b6b6b;
+    --rule: #c9a24b;
+    --paper: #fdfaf3;
+    --accent: #7a1f1f;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: 'EB Garamond', Georgia, 'Times New Roman', serif;
+    color: var(--ink);
+    background: var(--paper);
+    font-size: 11.2pt;
+    line-height: 1.55;
+  }
+  h1, h2, h3 { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; letter-spacing: 0.02em; }
+  .title-page {
+    text-align: center;
+    padding-top: 18mm;
+  }
+  .title-page .kicker {
+    text-transform: uppercase;
+    letter-spacing: 0.3em;
+    font-size: 10pt;
+    color: var(--muted);
+  }
+  .title-page h1 {
+    font-size: 30pt;
+    margin: 6pt 0 2pt 0;
+  }
+  .title-page .subtitle {
+    font-size: 13pt;
+    color: var(--muted);
+    font-style: italic;
+    margin-bottom: 14pt;
+  }
+  .meta-table {
+    display: inline-block;
+    text-align: left;
+    margin-top: 10pt;
+    font-size: 10.5pt;
+  }
+  .meta-table div { margin: 2pt 0; }
+  .meta-table b { color: var(--accent); }
+  hr.gold {
+    border: none;
+    border-top: 1.4pt solid var(--rule);
+    width: 40%;
+    margin: 16pt auto;
+  }
+  section.chapter { page-break-before: always; }
+  section.chapter:first-of-type { page-break-before: auto; }
+  h2.section-head {
+    font-size: 15pt;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    border-bottom: 1pt solid var(--rule);
+    padding-bottom: 4pt;
+    margin-top: 0;
+  }
+  h3 { font-size: 12.5pt; margin-bottom: 3pt; }
+  p { margin: 6pt 0; text-align: justify; }
+  .section-block { margin-bottom: 10pt; }
+  .section-block .label {
+    font-weight: 700;
+    color: var(--accent);
+    font-size: 10pt;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+  .chords-line {
+    font-size: 12.5pt;
+    letter-spacing: 0.02em;
+    margin-top: 2pt;
+  }
+  .chords-line .chord { font-weight: 700; }
+  .chords-line .sep { color: var(--muted); padding: 0 4pt; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 9.3pt;
+    margin: 8pt 0 14pt 0;
+  }
+  th, td { border-bottom: 0.5pt solid #ddd; padding: 3pt 5pt; text-align: left; }
+  th { color: var(--accent); text-transform: uppercase; font-size: 8pt; letter-spacing: 0.06em; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .conf-hedge { color: #a35b00; font-style: italic; }
+  ul.devices { list-style: none; padding-left: 0; }
+  ul.devices li {
+    padding: 5pt 0;
+    border-bottom: 0.5pt dotted #ccc;
+  }
+  ul.devices .dtype {
+    font-weight: 700;
+    color: var(--accent);
+    display: inline-block;
+    min-width: 150pt;
+  }
+  .badge {
+    display: inline-block;
+    font-size: 8pt;
+    padding: 1pt 5pt;
+    border-radius: 3pt;
+    background: #eee;
+    color: #555;
+    margin-left: 4pt;
+  }
+  .steal-item { margin-bottom: 12pt; page-break-inside: avoid; }
+  .steal-item h3 { color: var(--accent); }
+  .diagram-grid {
+    display: block;
+  }
+  .diagram-card {
+    display: inline-block;
+    vertical-align: top;
+    border: 0.5pt solid #ddd;
+    padding: 4pt;
+    margin: 0 6pt 6pt 0;
+    background: white;
+    width: 92pt;
+    break-inside: avoid;
+  }
+  .diagram-card svg { width: 100%; height: auto; display: block; }
+  .qa-block { margin-bottom: 10pt; }
+  .qa-block .q { font-weight: 700; font-style: italic; color: var(--accent); }
+  .source-note {
+    font-size: 9.5pt;
+    color: var(--muted);
+    border-top: 0.5pt solid var(--rule);
+    padding-top: 8pt;
+    margin-top: 10pt;
+  }
+  .no-data { color: var(--muted); font-style: italic; }
+</style>
+</head>
+<body>
+
+<div class="title-page">
+  <div class="kicker">Beatles Chordbook — Volume 1</div>
+  <h1>SOMETHING</h1>
+  <div class="subtitle">by The Beatles</div>
+  <hr class="gold">
+  <div class="meta-table">
+    <div><b>Album:</b> Abbey Road</div>
+    <div><b>Writer:</b> George Harrison</div>
+    <div><b>Key:</b> C major (bridge modulates to A major)</div>
+    <div><b>Duration:</b> 3:03</div>
+  </div>
+</div>
+
+<section class="chapter">
+  <h2 class="section-head">Harmonic Overview</h2>
+  <p>The source data places &#34;Something&#34; in C major for most of its duration, built from 27 distinct chords (F, Eb, G/D, C, Em/B, C7, C/E, D, G, Gsus4(2)/A, G/B, Am, ...). About 73% of chord instances analyze as plainly diatonic to their local key (I, ii, iii, IV, V, vi and their common seventh/sus variants), so the underlying grammar is conventional functional major-key harmony — verses and bridge both move mostly by circle-of-fifths root motion (IV, ii/V-type motion toward V, V toward I) rather than static vamping on one or two chords.</p>
+</section>
+
+<section class="chapter">
+  <h2 class="section-head">Chord Progression</h2>
+  <p class="no-data">Chord symbols and timings as transcribed in the source chord-annotation data.</p>
+  
+  <div class="section-block">
+    <div class="label">Intro &middot; 0:00&ndash;0:05</div>
+    <div class="chords-line">
+      
+        <span class="chord">F</span><span class="sep">&middot;</span><span class="chord">Eb</span><span class="sep">&middot;</span><span class="chord">G/D</span>
+      
+    </div>
+  </div>
+  
+  <div class="section-block">
+    <div class="label">Verse &middot; 0:05&ndash;0:38</div>
+    <div class="chords-line">
+      
+        <span class="chord">C</span><span class="sep">&middot;</span><span class="chord">Em/B</span><span class="sep">&middot;</span><span class="chord">C7</span><span class="sep">&middot;</span><span class="chord">F</span><span class="sep">&middot;</span><span class="chord">C/E</span><span class="sep">&middot;</span><span class="chord">D</span><span class="sep">&middot;</span><span class="chord">G</span><span class="sep">&middot;</span><span class="chord">Gsus4(2)/A</span><span class="sep">&middot;</span><span class="chord">G/B</span><span class="sep">&middot;</span><span class="chord">Am</span><span class="sep">&middot;</span><span class="chord">Abaug</span><span class="sep">&middot;</span><span class="chord">C/G</span><span class="sep">&middot;</span><span class="chord">D7</span><span class="sep">&middot;</span><span class="chord">F</span><span class="sep">&middot;</span><span class="chord">Eb</span><span class="sep">&middot;</span><span class="chord">G/D</span>
+      
+    </div>
+  </div>
+  
+  <div class="section-block">
+    <div class="label">Verse &middot; 0:38&ndash;1:11</div>
+    <div class="chords-line">
+      
+        <span class="chord">C</span><span class="sep">&middot;</span><span class="chord">Em/B</span><span class="sep">&middot;</span><span class="chord">C7</span><span class="sep">&middot;</span><span class="chord">F</span><span class="sep">&middot;</span><span class="chord">C/E</span><span class="sep">&middot;</span><span class="chord">D</span><span class="sep">&middot;</span><span class="chord">G</span><span class="sep">&middot;</span><span class="chord">Gsus4(2)/A</span><span class="sep">&middot;</span><span class="chord">G/B</span><span class="sep">&middot;</span><span class="chord">Am</span><span class="sep">&middot;</span><span class="chord">Abaug</span><span class="sep">&middot;</span><span class="chord">C/G</span><span class="sep">&middot;</span><span class="chord">D7</span><span class="sep">&middot;</span><span class="chord">F</span><span class="sep">&middot;</span><span class="chord">Eb</span><span class="sep">&middot;</span><span class="chord">G/D</span>
+      
+    </div>
+  </div>
+  
+  <div class="section-block">
+    <div class="label">Bridge &middot; 1:11&ndash;1:42</div>
+    <div class="chords-line">
+      
+        <span class="chord">A</span><span class="sep">&middot;</span><span class="chord">A</span><span class="sep">&middot;</span><span class="chord">C#m/G#</span><span class="sep">&middot;</span><span class="chord">F#m</span><span class="sep">&middot;</span><span class="chord">A/E</span><span class="sep">&middot;</span><span class="chord">D</span><span class="sep">&middot;</span><span class="chord">G</span><span class="sep">&middot;</span><span class="chord">A</span><span class="sep">&middot;</span><span class="chord">A/G#</span><span class="sep">&middot;</span><span class="chord">A/G</span><span class="sep">&middot;</span><span class="chord">A/F#</span><span class="sep">&middot;</span><span class="chord">A/F</span><span class="sep">&middot;</span><span class="chord">A/E</span><span class="sep">&middot;</span><span class="chord">A</span><span class="sep">&middot;</span><span class="chord">C#m/G#</span><span class="sep">&middot;</span><span class="chord">F#m</span><span class="sep">&middot;</span><span class="chord">A/E</span><span class="sep">&middot;</span><span class="chord">D</span><span class="sep">&middot;</span><span class="chord">G</span><span class="sep">&middot;</span><span class="chord">C</span><span class="sep">&middot;</span><span class="chord">C/B</span><span class="sep">&middot;</span><span class="chord">C/A</span><span class="sep">&middot;</span><span class="chord">C/G</span><span class="sep">&middot;</span><span class="chord">C/E</span><span class="sep">&middot;</span><span class="chord">C/D</span>
+      
+    </div>
+  </div>
+  
+  <div class="section-block">
+    <div class="label">Verse (Instrumental) &middot; 1:42&ndash;2:14</div>
+    <div class="chords-line">
+      
+        <span class="chord">C</span><span class="sep">&middot;</span><span class="chord">Em/B</span><span class="sep">&middot;</span><span class="chord">C7</span><span class="sep">&middot;</span><span class="chord">F</span><span class="sep">&middot;</span><span class="chord">C/E</span><span class="sep">&middot;</span><span class="chord">D</span><span class="sep">&middot;</span><span class="chord">G</span><span class="sep">&middot;</span><span class="chord">Gsus4(2)/A</span><span class="sep">&middot;</span><span class="chord">G/B</span><span class="sep">&middot;</span><span class="chord">Am</span><span class="sep">&middot;</span><span class="chord">Abaug</span><span class="sep">&middot;</span><span class="chord">C/G</span><span class="sep">&middot;</span><span class="chord">D7</span><span class="sep">&middot;</span><span class="chord">F</span><span class="sep">&middot;</span><span class="chord">Eb</span><span class="sep">&middot;</span><span class="chord">G/D</span><span class="sep">&middot;</span><span class="chord">C</span>
+      
+    </div>
+  </div>
+  
+  <div class="section-block">
+    <div class="label">Verse &middot; 2:14&ndash;2:46</div>
+    <div class="chords-line">
+      
+        <span class="chord">Em/B</span><span class="sep">&middot;</span><span class="chord">C7</span><span class="sep">&middot;</span><span class="chord">F</span><span class="sep">&middot;</span><span class="chord">C/E</span><span class="sep">&middot;</span><span class="chord">D</span><span class="sep">&middot;</span><span class="chord">G</span><span class="sep">&middot;</span><span class="chord">Gsus4(2)</span><span class="sep">&middot;</span><span class="chord">G/B</span><span class="sep">&middot;</span><span class="chord">Am</span><span class="sep">&middot;</span><span class="chord">Abaug</span><span class="sep">&middot;</span><span class="chord">C/G</span><span class="sep">&middot;</span><span class="chord">D7</span><span class="sep">&middot;</span><span class="chord">F</span><span class="sep">&middot;</span><span class="chord">Eb</span><span class="sep">&middot;</span><span class="chord">G/D</span><span class="sep">&middot;</span><span class="chord">A</span>
+      
+    </div>
+  </div>
+  
+  <div class="section-block">
+    <div class="label">Outro &middot; 2:46&ndash;2:59</div>
+    <div class="chords-line">
+      
+        <span class="chord">F</span><span class="sep">&middot;</span><span class="chord">Eb</span><span class="sep">&middot;</span><span class="chord">G/D</span><span class="sep">&middot;</span><span class="chord">C</span>
+      
+    </div>
+  </div>
+  
+</section>
+
+<section class="chapter">
+  <h2 class="section-head">Roman Numerals</h2>
+  <table>
+    <thead><tr><th class="num">Time</th><th>Chord</th><th>Numeral</th><th class="num">Conf.</th><th>Function</th><th>Section</th></tr></thead>
+    <tbody>
+    
+      <tr>
+        <td class="num">0:01</td>
+        <td>F</td>
+        <td class="">IV</td>
+        <td class="num">&mdash;</td>
+        <td>predominant</td>
+        <td>intro</td>
+      </tr>
+    
+      <tr>
+        <td class="num">0:03</td>
+        <td>Eb</td>
+        <td class="conf-hedge">bIII</td>
+        <td class="num">0.75</td>
+        <td>chromatic</td>
+        <td>intro</td>
+      </tr>
+    
+      <tr>
+        <td class="num">0:04</td>
+        <td>G/D</td>
+        <td class="">V</td>
+        <td class="num">&mdash;</td>
+        <td>dominant</td>
+        <td>intro</td>
+      </tr>
+    
+      <tr>
+        <td class="num">0:05</td>
+        <td>C</td>
+        <td class="">I</td>
+        <td class="num">&mdash;</td>
+        <td>tonic</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">0:09</td>
+        <td>Em/B</td>
+        <td class="">iii</td>
+        <td class="num">&mdash;</td>
+        <td>tonic substitute</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">0:13</td>
+        <td>C7</td>
+        <td class="conf-hedge">V/IV</td>
+        <td class="num">0.90</td>
+        <td>dominant</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">0:16</td>
+        <td>F</td>
+        <td class="">IV</td>
+        <td class="num">&mdash;</td>
+        <td>predominant</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">0:19</td>
+        <td>C/E</td>
+        <td class="">I</td>
+        <td class="num">&mdash;</td>
+        <td>tonic</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">0:20</td>
+        <td>D</td>
+        <td class="conf-hedge">V/V</td>
+        <td class="num">0.90</td>
+        <td>dominant</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">0:23</td>
+        <td>G</td>
+        <td class="">V</td>
+        <td class="num">&mdash;</td>
+        <td>dominant</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">0:24</td>
+        <td>Gsus4(2)/A</td>
+        <td class="">Vsus4</td>
+        <td class="num">&mdash;</td>
+        <td>dominant</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">0:25</td>
+        <td>G/B</td>
+        <td class="">V</td>
+        <td class="num">&mdash;</td>
+        <td>dominant</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">0:27</td>
+        <td>Am</td>
+        <td class="">vi</td>
+        <td class="num">&mdash;</td>
+        <td>tonic substitute</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">0:29</td>
+        <td>Abaug</td>
+        <td class="conf-hedge">bVI+</td>
+        <td class="num">0.75</td>
+        <td>chromatic</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">0:31</td>
+        <td>C/G</td>
+        <td class="">I</td>
+        <td class="num">&mdash;</td>
+        <td>tonic</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">0:33</td>
+        <td>D7</td>
+        <td class="conf-hedge">V/V</td>
+        <td class="num">0.60</td>
+        <td>dominant</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">0:34</td>
+        <td>F</td>
+        <td class="">IV</td>
+        <td class="num">&mdash;</td>
+        <td>predominant</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">0:36</td>
+        <td>Eb</td>
+        <td class="conf-hedge">bIII</td>
+        <td class="num">0.75</td>
+        <td>chromatic</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">0:37</td>
+        <td>G/D</td>
+        <td class="">V</td>
+        <td class="num">&mdash;</td>
+        <td>dominant</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">0:38</td>
+        <td>C</td>
+        <td class="">I</td>
+        <td class="num">&mdash;</td>
+        <td>tonic</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">0:42</td>
+        <td>Em/B</td>
+        <td class="">iii</td>
+        <td class="num">&mdash;</td>
+        <td>tonic substitute</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">0:46</td>
+        <td>C7</td>
+        <td class="conf-hedge">V/IV</td>
+        <td class="num">0.90</td>
+        <td>dominant</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">0:49</td>
+        <td>F</td>
+        <td class="">IV</td>
+        <td class="num">&mdash;</td>
+        <td>predominant</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">0:52</td>
+        <td>C/E</td>
+        <td class="">I</td>
+        <td class="num">&mdash;</td>
+        <td>tonic</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">0:53</td>
+        <td>D</td>
+        <td class="conf-hedge">V/V</td>
+        <td class="num">0.90</td>
+        <td>dominant</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">0:56</td>
+        <td>G</td>
+        <td class="">V</td>
+        <td class="num">&mdash;</td>
+        <td>dominant</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">0:57</td>
+        <td>Gsus4(2)/A</td>
+        <td class="">Vsus4</td>
+        <td class="num">&mdash;</td>
+        <td>dominant</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">0:58</td>
+        <td>G/B</td>
+        <td class="">V</td>
+        <td class="num">&mdash;</td>
+        <td>dominant</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:00</td>
+        <td>Am</td>
+        <td class="">vi</td>
+        <td class="num">&mdash;</td>
+        <td>tonic substitute</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:02</td>
+        <td>Abaug</td>
+        <td class="conf-hedge">bVI+</td>
+        <td class="num">0.75</td>
+        <td>chromatic</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:04</td>
+        <td>C/G</td>
+        <td class="">I</td>
+        <td class="num">&mdash;</td>
+        <td>tonic</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:05</td>
+        <td>D7</td>
+        <td class="conf-hedge">V/V</td>
+        <td class="num">0.60</td>
+        <td>dominant</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:07</td>
+        <td>F</td>
+        <td class="">IV</td>
+        <td class="num">&mdash;</td>
+        <td>predominant</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:09</td>
+        <td>Eb</td>
+        <td class="conf-hedge">bIII</td>
+        <td class="num">0.75</td>
+        <td>chromatic</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:10</td>
+        <td>G/D</td>
+        <td class="">V</td>
+        <td class="num">&mdash;</td>
+        <td>dominant</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:11</td>
+        <td>A</td>
+        <td class="">I</td>
+        <td class="num">&mdash;</td>
+        <td>tonic</td>
+        <td>bridge</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:15</td>
+        <td>A</td>
+        <td class="">I</td>
+        <td class="num">&mdash;</td>
+        <td>tonic</td>
+        <td>bridge</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:16</td>
+        <td>C#m/G#</td>
+        <td class="">iii</td>
+        <td class="num">&mdash;</td>
+        <td>tonic substitute</td>
+        <td>bridge</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:18</td>
+        <td>F#m</td>
+        <td class="">vi</td>
+        <td class="num">&mdash;</td>
+        <td>tonic substitute</td>
+        <td>bridge</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:20</td>
+        <td>A/E</td>
+        <td class="">I</td>
+        <td class="num">&mdash;</td>
+        <td>tonic</td>
+        <td>bridge</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:21</td>
+        <td>D</td>
+        <td class="">IV</td>
+        <td class="num">&mdash;</td>
+        <td>predominant</td>
+        <td>bridge</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:23</td>
+        <td>G</td>
+        <td class="conf-hedge">bVII</td>
+        <td class="num">0.75</td>
+        <td>chromatic</td>
+        <td>bridge</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:25</td>
+        <td>A</td>
+        <td class="">I</td>
+        <td class="num">&mdash;</td>
+        <td>tonic</td>
+        <td>bridge</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:25</td>
+        <td>A/G#</td>
+        <td class="">I</td>
+        <td class="num">&mdash;</td>
+        <td>tonic</td>
+        <td>bridge</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:26</td>
+        <td>A/G</td>
+        <td class="">I</td>
+        <td class="num">&mdash;</td>
+        <td>tonic</td>
+        <td>bridge</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:27</td>
+        <td>A/F#</td>
+        <td class="">I</td>
+        <td class="num">&mdash;</td>
+        <td>tonic</td>
+        <td>bridge</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:27</td>
+        <td>A/F</td>
+        <td class="">I</td>
+        <td class="num">&mdash;</td>
+        <td>tonic</td>
+        <td>bridge</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:28</td>
+        <td>A/E</td>
+        <td class="">I</td>
+        <td class="num">&mdash;</td>
+        <td>tonic</td>
+        <td>bridge</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:28</td>
+        <td>A</td>
+        <td class="">I</td>
+        <td class="num">&mdash;</td>
+        <td>tonic</td>
+        <td>bridge</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:30</td>
+        <td>C#m/G#</td>
+        <td class="">iii</td>
+        <td class="num">&mdash;</td>
+        <td>tonic substitute</td>
+        <td>bridge</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:32</td>
+        <td>F#m</td>
+        <td class="">vi</td>
+        <td class="num">&mdash;</td>
+        <td>tonic substitute</td>
+        <td>bridge</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:33</td>
+        <td>A/E</td>
+        <td class="">I</td>
+        <td class="num">&mdash;</td>
+        <td>tonic</td>
+        <td>bridge</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:35</td>
+        <td>D</td>
+        <td class="">IV</td>
+        <td class="num">&mdash;</td>
+        <td>predominant</td>
+        <td>bridge</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:37</td>
+        <td>G</td>
+        <td class="conf-hedge">bVII</td>
+        <td class="num">0.75</td>
+        <td>chromatic</td>
+        <td>bridge</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:38</td>
+        <td>C</td>
+        <td class="conf-hedge">bIII</td>
+        <td class="num">0.75</td>
+        <td>chromatic</td>
+        <td>bridge</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:39</td>
+        <td>C/B</td>
+        <td class="">I</td>
+        <td class="num">&mdash;</td>
+        <td>tonic</td>
+        <td>bridge</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:40</td>
+        <td>C/A</td>
+        <td class="">I</td>
+        <td class="num">&mdash;</td>
+        <td>tonic</td>
+        <td>bridge</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:40</td>
+        <td>C/G</td>
+        <td class="">I</td>
+        <td class="num">&mdash;</td>
+        <td>tonic</td>
+        <td>bridge</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:41</td>
+        <td>C/E</td>
+        <td class="">I</td>
+        <td class="num">&mdash;</td>
+        <td>tonic</td>
+        <td>bridge</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:41</td>
+        <td>C/D</td>
+        <td class="">I</td>
+        <td class="num">&mdash;</td>
+        <td>tonic</td>
+        <td>bridge</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:42</td>
+        <td>C</td>
+        <td class="">I</td>
+        <td class="num">&mdash;</td>
+        <td>tonic</td>
+        <td>verse_(instrumental)</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:45</td>
+        <td>Em/B</td>
+        <td class="">iii</td>
+        <td class="num">&mdash;</td>
+        <td>tonic substitute</td>
+        <td>verse_(instrumental)</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:49</td>
+        <td>C7</td>
+        <td class="conf-hedge">V/IV</td>
+        <td class="num">0.90</td>
+        <td>dominant</td>
+        <td>verse_(instrumental)</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:53</td>
+        <td>F</td>
+        <td class="">IV</td>
+        <td class="num">&mdash;</td>
+        <td>predominant</td>
+        <td>verse_(instrumental)</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:55</td>
+        <td>C/E</td>
+        <td class="">I</td>
+        <td class="num">&mdash;</td>
+        <td>tonic</td>
+        <td>verse_(instrumental)</td>
+      </tr>
+    
+      <tr>
+        <td class="num">1:56</td>
+        <td>D</td>
+        <td class="conf-hedge">V/V</td>
+        <td class="num">0.90</td>
+        <td>dominant</td>
+        <td>verse_(instrumental)</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:00</td>
+        <td>G</td>
+        <td class="">V</td>
+        <td class="num">&mdash;</td>
+        <td>dominant</td>
+        <td>verse_(instrumental)</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:01</td>
+        <td>Gsus4(2)/A</td>
+        <td class="">Vsus4</td>
+        <td class="num">&mdash;</td>
+        <td>dominant</td>
+        <td>verse_(instrumental)</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:01</td>
+        <td>G/B</td>
+        <td class="">V</td>
+        <td class="num">&mdash;</td>
+        <td>dominant</td>
+        <td>verse_(instrumental)</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:03</td>
+        <td>Am</td>
+        <td class="">vi</td>
+        <td class="num">&mdash;</td>
+        <td>tonic substitute</td>
+        <td>verse_(instrumental)</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:05</td>
+        <td>Abaug</td>
+        <td class="conf-hedge">bVI+</td>
+        <td class="num">0.75</td>
+        <td>chromatic</td>
+        <td>verse_(instrumental)</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:07</td>
+        <td>C/G</td>
+        <td class="">I</td>
+        <td class="num">&mdash;</td>
+        <td>tonic</td>
+        <td>verse_(instrumental)</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:09</td>
+        <td>D7</td>
+        <td class="conf-hedge">V/V</td>
+        <td class="num">0.60</td>
+        <td>dominant</td>
+        <td>verse_(instrumental)</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:10</td>
+        <td>F</td>
+        <td class="">IV</td>
+        <td class="num">&mdash;</td>
+        <td>predominant</td>
+        <td>verse_(instrumental)</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:12</td>
+        <td>Eb</td>
+        <td class="conf-hedge">bIII</td>
+        <td class="num">0.75</td>
+        <td>chromatic</td>
+        <td>verse_(instrumental)</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:13</td>
+        <td>G/D</td>
+        <td class="">V</td>
+        <td class="num">&mdash;</td>
+        <td>dominant</td>
+        <td>verse_(instrumental)</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:14</td>
+        <td>C</td>
+        <td class="">I</td>
+        <td class="num">&mdash;</td>
+        <td>tonic</td>
+        <td>verse_(instrumental)</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:18</td>
+        <td>Em/B</td>
+        <td class="">iii</td>
+        <td class="num">&mdash;</td>
+        <td>tonic substitute</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:21</td>
+        <td>C7</td>
+        <td class="conf-hedge">V/IV</td>
+        <td class="num">0.90</td>
+        <td>dominant</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:25</td>
+        <td>F</td>
+        <td class="">IV</td>
+        <td class="num">&mdash;</td>
+        <td>predominant</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:28</td>
+        <td>C/E</td>
+        <td class="">I</td>
+        <td class="num">&mdash;</td>
+        <td>tonic</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:28</td>
+        <td>D</td>
+        <td class="conf-hedge">V/V</td>
+        <td class="num">0.90</td>
+        <td>dominant</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:32</td>
+        <td>G</td>
+        <td class="">V</td>
+        <td class="num">&mdash;</td>
+        <td>dominant</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:33</td>
+        <td>Gsus4(2)</td>
+        <td class="">Vsus4</td>
+        <td class="num">&mdash;</td>
+        <td>dominant</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:34</td>
+        <td>G/B</td>
+        <td class="">V</td>
+        <td class="num">&mdash;</td>
+        <td>dominant</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:36</td>
+        <td>Am</td>
+        <td class="">vi</td>
+        <td class="num">&mdash;</td>
+        <td>tonic substitute</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:37</td>
+        <td>Abaug</td>
+        <td class="conf-hedge">bVI+</td>
+        <td class="num">0.75</td>
+        <td>chromatic</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:39</td>
+        <td>C/G</td>
+        <td class="">I</td>
+        <td class="num">&mdash;</td>
+        <td>tonic</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:41</td>
+        <td>D7</td>
+        <td class="conf-hedge">V/V</td>
+        <td class="num">0.60</td>
+        <td>dominant</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:43</td>
+        <td>F</td>
+        <td class="">IV</td>
+        <td class="num">&mdash;</td>
+        <td>predominant</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:45</td>
+        <td>Eb</td>
+        <td class="conf-hedge">bIII</td>
+        <td class="num">0.75</td>
+        <td>chromatic</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:45</td>
+        <td>G/D</td>
+        <td class="">V</td>
+        <td class="num">&mdash;</td>
+        <td>dominant</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:46</td>
+        <td>A</td>
+        <td class="conf-hedge">V/ii</td>
+        <td class="num">0.60</td>
+        <td>dominant</td>
+        <td>verse</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:50</td>
+        <td>F</td>
+        <td class="">IV</td>
+        <td class="num">&mdash;</td>
+        <td>predominant</td>
+        <td>outro</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:52</td>
+        <td>Eb</td>
+        <td class="conf-hedge">bIII</td>
+        <td class="num">0.75</td>
+        <td>chromatic</td>
+        <td>outro</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:53</td>
+        <td>G/D</td>
+        <td class="">V</td>
+        <td class="num">&mdash;</td>
+        <td>dominant</td>
+        <td>outro</td>
+      </tr>
+    
+      <tr>
+        <td class="num">2:54</td>
+        <td>C</td>
+        <td class="">I</td>
+        <td class="num">&mdash;</td>
+        <td>tonic</td>
+        <td>outro</td>
+      </tr>
+    
+    </tbody>
+  </table>
+</section>
+
+<section class="chapter">
+  <h2 class="section-head">Harmonic Devices</h2>
+  
+  <ul class="devices">
+    
+    <li>
+      <span class="dtype">Secondary Dominant</span>
+      possible C7 functions as V/IV, secondary dominant resolving to IV (F) — confidence 0.90
+      <span class="badge">&times;4</span>
+    </li>
+    
+    <li>
+      <span class="dtype">Secondary Dominant</span>
+      possible D functions as V/V, secondary dominant resolving to V (G) — confidence 0.90
+      <span class="badge">&times;8</span>
+    </li>
+    
+    <li>
+      <span class="dtype">Secondary Dominant</span>
+      possible A functions as V/ii, secondary dominant tonicizing ii (next chord does not confirm the resolution) — confidence 0.60
+      
+    </li>
+    
+    <li>
+      <span class="dtype">Borrowed Chord</span>
+      possible Eb (bIII) reads as modal mixture: a chord borrowed from the parallel minor/mixolydian mode of the local key — confidence 0.75
+      <span class="badge">&times;7</span>
+    </li>
+    
+    <li>
+      <span class="dtype">Borrowed Chord</span>
+      possible Abaug (bVI+) reads as modal mixture: a chord borrowed from the parallel minor/mixolydian mode of the local key — confidence 0.75
+      <span class="badge">&times;4</span>
+    </li>
+    
+    <li>
+      <span class="dtype">Borrowed Chord</span>
+      possible G (bVII) reads as modal mixture: a chord borrowed from the parallel minor/mixolydian mode of the local key — confidence 0.75
+      <span class="badge">&times;2</span>
+    </li>
+    
+    <li>
+      <span class="dtype">Chromatic Bass</span>
+      chromatic bass line: Am → Abaug → C/G — confidence 0.95
+      <span class="badge">&times;4</span>
+    </li>
+    
+    <li>
+      <span class="dtype">Chromatic Bass</span>
+      chromatic bass line: A → A/G# → A/G → A/F# → A/F → A/E — confidence 0.95
+      
+    </li>
+    
+    <li>
+      <span class="dtype">Cadence Authentic</span>
+      possible G/D → C (V → I) — confidence 0.85
+      <span class="badge">&times;5</span>
+    </li>
+    
+    <li>
+      <span class="dtype">Cadence Plagal</span>
+      possible F → C/E (IV → I) — confidence 0.80
+      <span class="badge">&times;4</span>
+    </li>
+    
+    <li>
+      <span class="dtype">Cadence Deceptive</span>
+      possible G/B → Am (V → vi) — confidence 0.75
+      <span class="badge">&times;4</span>
+    </li>
+    
+    <li>
+      <span class="dtype">Modulation</span>
+      modulation from C major to A major (source-annotated key change, 71.0s–98.4s) — confidence 1.00
+      
+    </li>
+    
+  </ul>
+  
+</section>
+
+<section class="chapter">
+  <h2 class="section-head">Unusual Chords</h2>
+  
+  <ul class="devices">
+    
+    
+      
+        
+        <li><span class="dtype">Eb</span> (bIII) &mdash; confidence 0.75</li>
+      
+    
+      
+        
+        <li><span class="dtype">G/D</span> (V) &mdash; confidence 1.00</li>
+      
+    
+      
+        
+        <li><span class="dtype">C</span> (I) &mdash; confidence 1.00</li>
+      
+    
+      
+        
+        <li><span class="dtype">C7</span> (V/IV) &mdash; confidence 0.90</li>
+      
+    
+      
+        
+        <li><span class="dtype">F</span> (IV) &mdash; confidence 1.00</li>
+      
+    
+      
+        
+        <li><span class="dtype">C/E</span> (I) &mdash; confidence 1.00</li>
+      
+    
+      
+        
+        <li><span class="dtype">D</span> (V/V) &mdash; confidence 0.90</li>
+      
+    
+      
+        
+        <li><span class="dtype">G/B</span> (V) &mdash; confidence 1.00</li>
+      
+    
+      
+        
+        <li><span class="dtype">Am</span> (vi) &mdash; confidence 1.00</li>
+      
+    
+      
+        
+        <li><span class="dtype">Abaug</span> (bVI+) &mdash; confidence 0.75</li>
+      
+    
+      
+        
+        <li><span class="dtype">C/G</span> (I) &mdash; confidence 1.00</li>
+      
+    
+      
+        
+        <li><span class="dtype">D7</span> (V/V) &mdash; confidence 0.60</li>
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+        
+        <li><span class="dtype">A</span> (I) &mdash; confidence 1.00</li>
+      
+    
+      
+        
+        <li><span class="dtype">G</span> (bVII) &mdash; confidence 0.75</li>
+      
+    
+      
+    
+      
+        
+        <li><span class="dtype">A/G#</span> (I) &mdash; confidence 1.00</li>
+      
+    
+      
+        
+        <li><span class="dtype">A/G</span> (I) &mdash; confidence 1.00</li>
+      
+    
+      
+        
+        <li><span class="dtype">A/F#</span> (I) &mdash; confidence 1.00</li>
+      
+    
+      
+        
+        <li><span class="dtype">A/F</span> (I) &mdash; confidence 1.00</li>
+      
+    
+      
+        
+        <li><span class="dtype">A/E</span> (I) &mdash; confidence 1.00</li>
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+  </ul>
+  
+</section>
+
+<section class="chapter">
+  <h2 class="section-head">Unusual Chords &mdash; Diagrams</h2>
+  <p class="no-data">
+    Generated programmatically from standard-tuning fretboard geometry (see
+    <code>analysis/diagrams.py</code>), not copied from any chord-chart source.
+    Voicings are shown in root position; the song's actual bass note for a
+    given occurrence may differ (see Chord Progression).
+  </p>
+  
+  <div class="diagram-grid">
+    
+    <div class="diagram-card">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 215" width="160" height="215" font-family="Georgia, serif">
+<rect x="0" y="0" width="160" height="215" fill="white"/>
+<text x="80.0" y="16" text-anchor="middle" font-size="15" font-weight="bold">C</text>
+<text x="80.0" y="30" text-anchor="middle" font-size="11" fill="#555">I</text>
+<line x1="24" y1="58" x2="136" y2="58" stroke="black" stroke-width="2"/>
+<line x1="24" y1="88" x2="136" y2="88" stroke="black" stroke-width="1"/>
+<line x1="24" y1="118" x2="136" y2="118" stroke="black" stroke-width="1"/>
+<line x1="24" y1="148" x2="136" y2="148" stroke="black" stroke-width="1"/>
+<line x1="24" y1="178" x2="136" y2="178" stroke="black" stroke-width="1"/>
+<line x1="24.0" y1="58" x2="24.0" y2="178" stroke="black" stroke-width="1"/>
+<line x1="46.4" y1="58" x2="46.4" y2="178" stroke="black" stroke-width="1"/>
+<line x1="68.8" y1="58" x2="68.8" y2="178" stroke="black" stroke-width="1"/>
+<line x1="91.19999999999999" y1="58" x2="91.19999999999999" y2="178" stroke="black" stroke-width="1"/>
+<line x1="113.6" y1="58" x2="113.6" y2="178" stroke="black" stroke-width="1"/>
+<line x1="136.0" y1="58" x2="136.0" y2="178" stroke="black" stroke-width="1"/>
+<text x="24.0" y="48" text-anchor="middle" font-size="12">×</text>
+<circle cx="46.4" cy="133.0" r="7" fill="black"/>
+<circle cx="68.8" cy="103.0" r="7" fill="black"/>
+<circle cx="91.19999999999999" cy="44" r="4.5" fill="none" stroke="black" stroke-width="1.3"/>
+<circle cx="113.6" cy="73.0" r="7" fill="black"/>
+<circle cx="136.0" cy="44" r="4.5" fill="none" stroke="black" stroke-width="1.3"/>
+</svg>
+    </div>
+    
+    <div class="diagram-card">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 215" width="160" height="215" font-family="Georgia, serif">
+<rect x="0" y="0" width="160" height="215" fill="white"/>
+<text x="80.0" y="16" text-anchor="middle" font-size="15" font-weight="bold">F</text>
+<text x="80.0" y="30" text-anchor="middle" font-size="11" fill="#555">IV</text>
+<line x1="24" y1="58" x2="136" y2="58" stroke="black" stroke-width="2"/>
+<line x1="24" y1="88" x2="136" y2="88" stroke="black" stroke-width="1"/>
+<line x1="24" y1="118" x2="136" y2="118" stroke="black" stroke-width="1"/>
+<line x1="24" y1="148" x2="136" y2="148" stroke="black" stroke-width="1"/>
+<line x1="24" y1="178" x2="136" y2="178" stroke="black" stroke-width="1"/>
+<line x1="24.0" y1="58" x2="24.0" y2="178" stroke="black" stroke-width="1"/>
+<line x1="46.4" y1="58" x2="46.4" y2="178" stroke="black" stroke-width="1"/>
+<line x1="68.8" y1="58" x2="68.8" y2="178" stroke="black" stroke-width="1"/>
+<line x1="91.19999999999999" y1="58" x2="91.19999999999999" y2="178" stroke="black" stroke-width="1"/>
+<line x1="113.6" y1="58" x2="113.6" y2="178" stroke="black" stroke-width="1"/>
+<line x1="136.0" y1="58" x2="136.0" y2="178" stroke="black" stroke-width="1"/>
+<circle cx="24.0" cy="73.0" r="7" fill="black"/>
+<circle cx="46.4" cy="44" r="4.5" fill="none" stroke="black" stroke-width="1.3"/>
+<text x="68.8" y="48" text-anchor="middle" font-size="12">×</text>
+<circle cx="91.19999999999999" cy="103.0" r="7" fill="black"/>
+<circle cx="113.6" cy="73.0" r="7" fill="black"/>
+<circle cx="136.0" cy="73.0" r="7" fill="black"/>
+</svg>
+    </div>
+    
+    <div class="diagram-card">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 215" width="160" height="215" font-family="Georgia, serif">
+<rect x="0" y="0" width="160" height="215" fill="white"/>
+<text x="80.0" y="16" text-anchor="middle" font-size="15" font-weight="bold">G</text>
+<text x="80.0" y="30" text-anchor="middle" font-size="11" fill="#555">V</text>
+<line x1="24" y1="58" x2="136" y2="58" stroke="black" stroke-width="2"/>
+<line x1="24" y1="88" x2="136" y2="88" stroke="black" stroke-width="1"/>
+<line x1="24" y1="118" x2="136" y2="118" stroke="black" stroke-width="1"/>
+<line x1="24" y1="148" x2="136" y2="148" stroke="black" stroke-width="1"/>
+<line x1="24" y1="178" x2="136" y2="178" stroke="black" stroke-width="1"/>
+<line x1="24.0" y1="58" x2="24.0" y2="178" stroke="black" stroke-width="1"/>
+<line x1="46.4" y1="58" x2="46.4" y2="178" stroke="black" stroke-width="1"/>
+<line x1="68.8" y1="58" x2="68.8" y2="178" stroke="black" stroke-width="1"/>
+<line x1="91.19999999999999" y1="58" x2="91.19999999999999" y2="178" stroke="black" stroke-width="1"/>
+<line x1="113.6" y1="58" x2="113.6" y2="178" stroke="black" stroke-width="1"/>
+<line x1="136.0" y1="58" x2="136.0" y2="178" stroke="black" stroke-width="1"/>
+<circle cx="24.0" cy="133.0" r="7" fill="black"/>
+<circle cx="46.4" cy="103.0" r="7" fill="black"/>
+<circle cx="68.8" cy="44" r="4.5" fill="none" stroke="black" stroke-width="1.3"/>
+<circle cx="91.19999999999999" cy="44" r="4.5" fill="none" stroke="black" stroke-width="1.3"/>
+<circle cx="113.6" cy="44" r="4.5" fill="none" stroke="black" stroke-width="1.3"/>
+<circle cx="136.0" cy="133.0" r="7" fill="black"/>
+</svg>
+    </div>
+    
+    <div class="diagram-card">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 215" width="160" height="215" font-family="Georgia, serif">
+<rect x="0" y="0" width="160" height="215" fill="white"/>
+<text x="80.0" y="16" text-anchor="middle" font-size="15" font-weight="bold">Am</text>
+<text x="80.0" y="30" text-anchor="middle" font-size="11" fill="#555">vi</text>
+<line x1="24" y1="58" x2="136" y2="58" stroke="black" stroke-width="2"/>
+<line x1="24" y1="88" x2="136" y2="88" stroke="black" stroke-width="1"/>
+<line x1="24" y1="118" x2="136" y2="118" stroke="black" stroke-width="1"/>
+<line x1="24" y1="148" x2="136" y2="148" stroke="black" stroke-width="1"/>
+<line x1="24" y1="178" x2="136" y2="178" stroke="black" stroke-width="1"/>
+<line x1="24.0" y1="58" x2="24.0" y2="178" stroke="black" stroke-width="1"/>
+<line x1="46.4" y1="58" x2="46.4" y2="178" stroke="black" stroke-width="1"/>
+<line x1="68.8" y1="58" x2="68.8" y2="178" stroke="black" stroke-width="1"/>
+<line x1="91.19999999999999" y1="58" x2="91.19999999999999" y2="178" stroke="black" stroke-width="1"/>
+<line x1="113.6" y1="58" x2="113.6" y2="178" stroke="black" stroke-width="1"/>
+<line x1="136.0" y1="58" x2="136.0" y2="178" stroke="black" stroke-width="1"/>
+<text x="24.0" y="48" text-anchor="middle" font-size="12">×</text>
+<circle cx="46.4" cy="44" r="4.5" fill="none" stroke="black" stroke-width="1.3"/>
+<circle cx="68.8" cy="103.0" r="7" fill="black"/>
+<circle cx="91.19999999999999" cy="103.0" r="7" fill="black"/>
+<circle cx="113.6" cy="73.0" r="7" fill="black"/>
+<circle cx="136.0" cy="44" r="4.5" fill="none" stroke="black" stroke-width="1.3"/>
+</svg>
+    </div>
+    
+    <div class="diagram-card">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 215" width="160" height="215" font-family="Georgia, serif">
+<rect x="0" y="0" width="160" height="215" fill="white"/>
+<text x="80.0" y="16" text-anchor="middle" font-size="15" font-weight="bold">Em</text>
+<text x="80.0" y="30" text-anchor="middle" font-size="11" fill="#555">iii</text>
+<line x1="24" y1="58" x2="136" y2="58" stroke="black" stroke-width="2"/>
+<line x1="24" y1="88" x2="136" y2="88" stroke="black" stroke-width="1"/>
+<line x1="24" y1="118" x2="136" y2="118" stroke="black" stroke-width="1"/>
+<line x1="24" y1="148" x2="136" y2="148" stroke="black" stroke-width="1"/>
+<line x1="24" y1="178" x2="136" y2="178" stroke="black" stroke-width="1"/>
+<line x1="24.0" y1="58" x2="24.0" y2="178" stroke="black" stroke-width="1"/>
+<line x1="46.4" y1="58" x2="46.4" y2="178" stroke="black" stroke-width="1"/>
+<line x1="68.8" y1="58" x2="68.8" y2="178" stroke="black" stroke-width="1"/>
+<line x1="91.19999999999999" y1="58" x2="91.19999999999999" y2="178" stroke="black" stroke-width="1"/>
+<line x1="113.6" y1="58" x2="113.6" y2="178" stroke="black" stroke-width="1"/>
+<line x1="136.0" y1="58" x2="136.0" y2="178" stroke="black" stroke-width="1"/>
+<circle cx="24.0" cy="44" r="4.5" fill="none" stroke="black" stroke-width="1.3"/>
+<circle cx="46.4" cy="103.0" r="7" fill="black"/>
+<circle cx="68.8" cy="103.0" r="7" fill="black"/>
+<circle cx="91.19999999999999" cy="44" r="4.5" fill="none" stroke="black" stroke-width="1.3"/>
+<circle cx="113.6" cy="44" r="4.5" fill="none" stroke="black" stroke-width="1.3"/>
+<circle cx="136.0" cy="44" r="4.5" fill="none" stroke="black" stroke-width="1.3"/>
+</svg>
+    </div>
+    
+    <div class="diagram-card">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 215" width="160" height="215" font-family="Georgia, serif">
+<rect x="0" y="0" width="160" height="215" fill="white"/>
+<text x="80.0" y="16" text-anchor="middle" font-size="15" font-weight="bold">Eb</text>
+<text x="80.0" y="30" text-anchor="middle" font-size="11" fill="#555">bIII</text>
+<line x1="24" y1="58" x2="136" y2="58" stroke="black" stroke-width="2"/>
+<line x1="24" y1="88" x2="136" y2="88" stroke="black" stroke-width="1"/>
+<line x1="24" y1="118" x2="136" y2="118" stroke="black" stroke-width="1"/>
+<line x1="24" y1="148" x2="136" y2="148" stroke="black" stroke-width="1"/>
+<line x1="24" y1="178" x2="136" y2="178" stroke="black" stroke-width="1"/>
+<line x1="24.0" y1="58" x2="24.0" y2="178" stroke="black" stroke-width="1"/>
+<line x1="46.4" y1="58" x2="46.4" y2="178" stroke="black" stroke-width="1"/>
+<line x1="68.8" y1="58" x2="68.8" y2="178" stroke="black" stroke-width="1"/>
+<line x1="91.19999999999999" y1="58" x2="91.19999999999999" y2="178" stroke="black" stroke-width="1"/>
+<line x1="113.6" y1="58" x2="113.6" y2="178" stroke="black" stroke-width="1"/>
+<line x1="136.0" y1="58" x2="136.0" y2="178" stroke="black" stroke-width="1"/>
+<text x="24.0" y="48" text-anchor="middle" font-size="12">×</text>
+<text x="46.4" y="48" text-anchor="middle" font-size="12">×</text>
+<circle cx="68.8" cy="73.0" r="7" fill="black"/>
+<circle cx="91.19999999999999" cy="133.0" r="7" fill="black"/>
+<circle cx="113.6" cy="163.0" r="7" fill="black"/>
+<circle cx="136.0" cy="133.0" r="7" fill="black"/>
+</svg>
+    </div>
+    
+    <div class="diagram-card">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 215" width="160" height="215" font-family="Georgia, serif">
+<rect x="0" y="0" width="160" height="215" fill="white"/>
+<text x="80.0" y="16" text-anchor="middle" font-size="15" font-weight="bold">Abaug</text>
+<text x="80.0" y="30" text-anchor="middle" font-size="11" fill="#555">bVI+</text>
+<line x1="24" y1="58" x2="136" y2="58" stroke="black" stroke-width="2"/>
+<line x1="24" y1="88" x2="136" y2="88" stroke="black" stroke-width="1"/>
+<line x1="24" y1="118" x2="136" y2="118" stroke="black" stroke-width="1"/>
+<line x1="24" y1="148" x2="136" y2="148" stroke="black" stroke-width="1"/>
+<line x1="24" y1="178" x2="136" y2="178" stroke="black" stroke-width="1"/>
+<line x1="24.0" y1="58" x2="24.0" y2="178" stroke="black" stroke-width="1"/>
+<line x1="46.4" y1="58" x2="46.4" y2="178" stroke="black" stroke-width="1"/>
+<line x1="68.8" y1="58" x2="68.8" y2="178" stroke="black" stroke-width="1"/>
+<line x1="91.19999999999999" y1="58" x2="91.19999999999999" y2="178" stroke="black" stroke-width="1"/>
+<line x1="113.6" y1="58" x2="113.6" y2="178" stroke="black" stroke-width="1"/>
+<line x1="136.0" y1="58" x2="136.0" y2="178" stroke="black" stroke-width="1"/>
+<circle cx="24.0" cy="163.0" r="7" fill="black"/>
+<text x="46.4" y="48" text-anchor="middle" font-size="12">×</text>
+<circle cx="68.8" cy="103.0" r="7" fill="black"/>
+<circle cx="91.19999999999999" cy="73.0" r="7" fill="black"/>
+<circle cx="113.6" cy="73.0" r="7" fill="black"/>
+<circle cx="136.0" cy="44" r="4.5" fill="none" stroke="black" stroke-width="1.3"/>
+</svg>
+    </div>
+    
+    <div class="diagram-card">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 215" width="160" height="215" font-family="Georgia, serif">
+<rect x="0" y="0" width="160" height="215" fill="white"/>
+<text x="80.0" y="16" text-anchor="middle" font-size="15" font-weight="bold">C7</text>
+<text x="80.0" y="30" text-anchor="middle" font-size="11" fill="#555">V/IV</text>
+<line x1="24" y1="58" x2="136" y2="58" stroke="black" stroke-width="2"/>
+<line x1="24" y1="88" x2="136" y2="88" stroke="black" stroke-width="1"/>
+<line x1="24" y1="118" x2="136" y2="118" stroke="black" stroke-width="1"/>
+<line x1="24" y1="148" x2="136" y2="148" stroke="black" stroke-width="1"/>
+<line x1="24" y1="178" x2="136" y2="178" stroke="black" stroke-width="1"/>
+<line x1="24.0" y1="58" x2="24.0" y2="178" stroke="black" stroke-width="1"/>
+<line x1="46.4" y1="58" x2="46.4" y2="178" stroke="black" stroke-width="1"/>
+<line x1="68.8" y1="58" x2="68.8" y2="178" stroke="black" stroke-width="1"/>
+<line x1="91.19999999999999" y1="58" x2="91.19999999999999" y2="178" stroke="black" stroke-width="1"/>
+<line x1="113.6" y1="58" x2="113.6" y2="178" stroke="black" stroke-width="1"/>
+<line x1="136.0" y1="58" x2="136.0" y2="178" stroke="black" stroke-width="1"/>
+<text x="24.0" y="48" text-anchor="middle" font-size="12">×</text>
+<circle cx="46.4" cy="133.0" r="7" fill="black"/>
+<circle cx="68.8" cy="103.0" r="7" fill="black"/>
+<circle cx="91.19999999999999" cy="133.0" r="7" fill="black"/>
+<text x="113.6" y="48" text-anchor="middle" font-size="12">×</text>
+<circle cx="136.0" cy="133.0" r="7" fill="black"/>
+</svg>
+    </div>
+    
+    <div class="diagram-card">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 215" width="160" height="215" font-family="Georgia, serif">
+<rect x="0" y="0" width="160" height="215" fill="white"/>
+<text x="80.0" y="16" text-anchor="middle" font-size="15" font-weight="bold">D</text>
+<text x="80.0" y="30" text-anchor="middle" font-size="11" fill="#555">V/V</text>
+<line x1="24" y1="58" x2="136" y2="58" stroke="black" stroke-width="2"/>
+<line x1="24" y1="88" x2="136" y2="88" stroke="black" stroke-width="1"/>
+<line x1="24" y1="118" x2="136" y2="118" stroke="black" stroke-width="1"/>
+<line x1="24" y1="148" x2="136" y2="148" stroke="black" stroke-width="1"/>
+<line x1="24" y1="178" x2="136" y2="178" stroke="black" stroke-width="1"/>
+<line x1="24.0" y1="58" x2="24.0" y2="178" stroke="black" stroke-width="1"/>
+<line x1="46.4" y1="58" x2="46.4" y2="178" stroke="black" stroke-width="1"/>
+<line x1="68.8" y1="58" x2="68.8" y2="178" stroke="black" stroke-width="1"/>
+<line x1="91.19999999999999" y1="58" x2="91.19999999999999" y2="178" stroke="black" stroke-width="1"/>
+<line x1="113.6" y1="58" x2="113.6" y2="178" stroke="black" stroke-width="1"/>
+<line x1="136.0" y1="58" x2="136.0" y2="178" stroke="black" stroke-width="1"/>
+<text x="24.0" y="48" text-anchor="middle" font-size="12">×</text>
+<text x="46.4" y="48" text-anchor="middle" font-size="12">×</text>
+<circle cx="68.8" cy="44" r="4.5" fill="none" stroke="black" stroke-width="1.3"/>
+<circle cx="91.19999999999999" cy="103.0" r="7" fill="black"/>
+<circle cx="113.6" cy="133.0" r="7" fill="black"/>
+<circle cx="136.0" cy="103.0" r="7" fill="black"/>
+</svg>
+    </div>
+    
+    <div class="diagram-card">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 215" width="160" height="215" font-family="Georgia, serif">
+<rect x="0" y="0" width="160" height="215" fill="white"/>
+<text x="80.0" y="16" text-anchor="middle" font-size="15" font-weight="bold">Gsus4(2)</text>
+<text x="80.0" y="30" text-anchor="middle" font-size="11" fill="#555">Vsus4</text>
+<line x1="24" y1="58" x2="136" y2="58" stroke="black" stroke-width="2"/>
+<line x1="24" y1="88" x2="136" y2="88" stroke="black" stroke-width="1"/>
+<line x1="24" y1="118" x2="136" y2="118" stroke="black" stroke-width="1"/>
+<line x1="24" y1="148" x2="136" y2="148" stroke="black" stroke-width="1"/>
+<line x1="24" y1="178" x2="136" y2="178" stroke="black" stroke-width="1"/>
+<line x1="24.0" y1="58" x2="24.0" y2="178" stroke="black" stroke-width="1"/>
+<line x1="46.4" y1="58" x2="46.4" y2="178" stroke="black" stroke-width="1"/>
+<line x1="68.8" y1="58" x2="68.8" y2="178" stroke="black" stroke-width="1"/>
+<line x1="91.19999999999999" y1="58" x2="91.19999999999999" y2="178" stroke="black" stroke-width="1"/>
+<line x1="113.6" y1="58" x2="113.6" y2="178" stroke="black" stroke-width="1"/>
+<line x1="136.0" y1="58" x2="136.0" y2="178" stroke="black" stroke-width="1"/>
+<circle cx="24.0" cy="133.0" r="7" fill="black"/>
+<circle cx="46.4" cy="133.0" r="7" fill="black"/>
+<circle cx="68.8" cy="44" r="4.5" fill="none" stroke="black" stroke-width="1.3"/>
+<circle cx="91.19999999999999" cy="44" r="4.5" fill="none" stroke="black" stroke-width="1.3"/>
+<circle cx="113.6" cy="133.0" r="7" fill="black"/>
+<circle cx="136.0" cy="133.0" r="7" fill="black"/>
+</svg>
+    </div>
+    
+  </div>
+  
+</section>
+
+<section class="chapter">
+  <h2 class="section-head">What to Steal</h2>
+  <p class="no-data">Reusable harmonic ideas generalized to any key &mdash; not a transcription exercise.</p>
+  
+  <div class="steal-item">
+    <h3>1. Major → borrowed chord → major (modal mixture)</h3>
+    <p>This song colors a plain major-key progression with chords borrowed from the parallel minor/mixolydian mode (bIII, bVI+, bVII appear here). The technique generalizes to any major key: take a diatonic progression like `I – IV – V – I` and swap one chord for its borrowed counterpart — `I – bVI – V – I` or `I – IV – bVII – I` — then resolve back to a diatonic chord immediately after. The borrowed chord reads as a brief tint rather than a key change because it&#39;s surrounded by diatonic harmony on both sides. Try this in other keys: pick any major-key progression you already use and replace one chord with its bIII, bVI, or bVII counterpart.</p>
+  </div>
+  
+  <div class="steal-item">
+    <h3>2. Chromatic bass line under a static or slow-moving chord</h3>
+    <p>Rather than changing the chord to create motion, keep the chord (or a closely related family of chords over the same root/quality) mostly still and walk the bass note down — or up — by half step: `5 → maj7 → b7 → 6 → b6 → 5` under a single major triad is a reusable skeleton (in C: `C → C/B → C/Bb → C/A → C/Ab → C/G`). The ear tracks the descending line as the main event; the chord above it barely has to move. This works especially well as a two-to-four-bar link between two chords that are a third or a fourth apart, since the walk can be aimed to land exactly on the next chord&#39;s root or fifth. Try this: take any two chords you currently jump between directly, and fill the gap with a chromatic bass walk connecting their roots.</p>
+  </div>
+  
+  <div class="steal-item">
+    <h3>3. Dominant coloration: tonicize the next chord before you get there</h3>
+    <p>Instead of moving straight from one diatonic chord to the next, insert that chord&#39;s own dominant first (V/IV, V/V, V/ii appear here, each resolving down a fifth into its target). The generic move is: before landing on any diatonic chord `X`, play the major or dominant-seventh chord a fifth above `X`&#39;s root for a beat or two. This adds forward pull and a moment of harmonic tension right before an otherwise unremarkable diatonic arrival, without ever really leaving the key. Try this: in a `I – IV` move, insert the dominant of IV (i.e. `I7`-quality-on-the-tonic-root, functioning as V/IV) just before the IV chord.</p>
+  </div>
+  
+  <div class="steal-item">
+    <h3>4. Direct (unprepared) modulation for a contrasting section</h3>
+    <p>Move a bridge or contrasting section straight into a new key on its downbeat — no pivot chord, no chromatic ramp, just a cut. A common and very singable choice is up a major third (as here) or up a whole step; both read as a lift in energy specifically because there&#39;s no harmonic preparation softening the arrival. The trick to making it land smoothly rather than jarringly is melodic, not harmonic: carry the last melody note (or a note close to it) over as a chord tone of the new key&#39;s tonic. Try this: write an 8-bar section that ends on your tonic, then start the next section&#39;s melody on the same pitch, reharmonized as scale degree 1, 3, or 5 of a key a third away.</p>
+  </div>
+  
+  <div class="steal-item">
+    <h3>5. Avoid the obvious cadence</h3>
+    <p>This progression repeatedly reaches its dominant chord and then resolves somewhere other than the plain authentic V→I (deceptive, plagal cadences occur alongside authentic ones). Deceptive resolution (V → vi) keeps a phrase from feeling fully closed, which is useful right before a repeat or a new verse; plagal motion (IV → I) gives a softer, more hymn-like close than V → I. Try this: the next time a phrase you&#39;re writing wants to land on V → I, resolve to vi instead for one pass through the form, and save the authentic cadence for the final time.</p>
+  </div>
+  
+</section>
+
+<section class="chapter">
+  <h2 class="section-head">Further Analysis</h2>
+  
+  <div class="qa-block">
+    <div class="q">What is the basic harmonic language of the song?</div>
+    <p>The source data places &#34;Something&#34; in C major for most of its duration, built from 27 distinct chords (F, Eb, G/D, C, Em/B, C7, C/E, D, G, Gsus4(2)/A, G/B, Am, ...). About 73% of chord instances analyze as plainly diatonic to their local key (I, ii, iii, IV, V, vi and their common seventh/sus variants), so the underlying grammar is conventional functional major-key harmony — verses and bridge both move mostly by circle-of-fifths root motion (IV, ii/V-type motion toward V, V toward I) rather than static vamping on one or two chords.</p>
+  </div>
+  
+  <div class="qa-block">
+    <div class="q">What are the most unusual chords?</div>
+    <p>The most striking chord in the progression is the augmented triad built on the flat sixth degree (bVI+), used as a chromatic voice-leading pivot rather than a stable harmony; Eb (bIII); Abaug (bVI+); G (bVII) are the chords that step furthest outside the plain diatonic set.</p>
+  </div>
+  
+  <div class="qa-block">
+    <div class="q">Where does the harmony depart from simple diatonic harmony?</div>
+    <p>26 of 97 chord instances (27%) fall outside the plain diatonic set of their local key. These cluster into two families: dominant-function chords borrowed a fifth away from a diatonic target (secondary dominants), and major/augmented triads built on scale degrees that are minor or absent in the home major scale (modal mixture / chromatic mediants).</p>
+  </div>
+  
+  <div class="qa-block">
+    <div class="q">Which chords are borrowed?</div>
+    <p>Borrowed/mixture chords: Eb (bIII, x7); Abaug (bVI+, x4); G (bVII, x2). These are chords whose root is diatonic-adjacent but whose quality (or scale-degree) belongs to the parallel minor or mixolydian mode rather than the major scale of the local key.</p>
+  </div>
+  
+  <div class="qa-block">
+    <div class="q">Which chords function as secondary dominants?</div>
+    <p>Secondary dominants: C7 (V/IV, confidence 0.90, seen 4x); D (V/V, confidence 0.90, seen 8x); A (V/ii, confidence 0.60, seen 1x).</p>
+  </div>
+  
+  <div class="qa-block">
+    <div class="q">Are there interesting bass movements?</div>
+    <p>Yes — the song features fully chromatic, stepwise bass lines under held or slowly-changing harmony: chromatic bass line: Am → Abaug → C/G; chromatic bass line: A → A/G# → A/G → A/F# → A/F → A/E. This is bass-line-driven chromaticism: the chord symbols themselves change quality only occasionally, but the lowest voice walks by half step, so the surface harmony sounds far more mobile than the underlying chord vocabulary would suggest.</p>
+  </div>
+  
+  <div class="qa-block">
+    <div class="q">Are there modulations or tonicizations?</div>
+    <p>Yes, and it is explicit in the source annotation rather than inferred: modulation from C major to A major (source-annotated key change, 71.0s–98.4s). The new key is reached directly (the bridge simply begins in the new key on its downbeat) rather than through a written-out pivot-chord modulation, which is why this is reported as a source-confirmed modulation at confidence 1.00 rather than a hedged tonicization.</p>
+  </div>
+  
+  <div class="qa-block">
+    <div class="q">What makes the harmony sound emotionally distinctive?</div>
+    <p>The emotional character comes from the interaction of modal-mixture chords add a bittersweet, major/minor-blended color to otherwise bright major harmony; chromatic bass walks create continuous harmonic motion under sustained chords, a slow-building, longing quality; secondary dominants add forward pull toward each phrase&#39;s arrival point without ever leaving the home key for long; the abrupt, unprepared modulation up to the bridge creates a lift/brightening effect typical of a `truck-driver&#39;s key change` but arrived at with more harmonic sophistication than a simple transposition.</p>
+  </div>
+  
+  <div class="qa-block">
+    <div class="q">What compositional techniques could a musician learn from it?</div>
+    <p>Full reusable techniques are expanded in the &#34;What to steal&#34; section below; in short: borrow a chord from the parallel minor/mixolydian mode for one beat of color without changing key; walk the bass chromatically under a static or slow-moving chord to manufacture motion; tonicize an upcoming diatonic chord with its own dominant a bar or two early; modulate a contrasting section (bridge) directly, without a pivot chord, for a structural lift.</p>
+  </div>
+  
+</section>
+
+<section class="chapter">
+  <h2 class="section-head">Source / Methodology</h2>
+  <p>Chord, key, and section data retrieved from the isophonics-beatles-jams dataset (originally Isophonics/C4DM annotations, redistributed by MARL under a permissive license), file `data/raw/something.jams`, retrieved 2026-08-21. See SOURCES.md for full provenance.</p>
+  <p class="source-note">
+    Every chord shown in this chapter originates from the source chord-annotation data; the roman
+    numerals, harmonic-device labels, and analysis prose are derived from those chords by this
+    project's analysis engine. Interpretations with confidence below 0.95 are marked as
+    <span class="conf-hedge">possible</span> rather than asserted as fact.
+  </p>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,2074 @@
+{
+  "title": "Something",
+  "artist": "The Beatles",
+  "album": "Abbey Road",
+  "writer": "George Harrison",
+  "duration": 183.0,
+  "key": "C major",
+  "key_detail": {
+    "tonic": "C",
+    "mode": "major",
+    "source": "isophonics key_mode annotation (https://raw.githubusercontent.com/marl/jams-data/master/datasets/Isophonics/The%20Beatles/11_-_Abbey_Road/02_-_Something.jams)",
+    "confidence": 1.0,
+    "start": null,
+    "end": null,
+    "label": ""
+  },
+  "secondary_keys": [
+    {
+      "tonic": "A",
+      "mode": "major",
+      "source": "isophonics key_mode annotation (https://raw.githubusercontent.com/marl/jams-data/master/datasets/Isophonics/The%20Beatles/11_-_Abbey_Road/02_-_Something.jams)",
+      "confidence": 1.0,
+      "start": 70.957,
+      "end": 98.39599999999999,
+      "label": "modulation (source-annotated)"
+    }
+  ],
+  "sections": [
+    {
+      "name": "silence",
+      "start": 0.0,
+      "end": 0.35
+    },
+    {
+      "name": "intro",
+      "start": 0.35,
+      "end": 5.055
+    },
+    {
+      "name": "verse",
+      "start": 5.055,
+      "end": 38.101
+    },
+    {
+      "name": "verse",
+      "start": 38.101,
+      "end": 70.918
+    },
+    {
+      "name": "bridge",
+      "start": 70.918,
+      "end": 101.789
+    },
+    {
+      "name": "verse_(instrumental)",
+      "start": 101.789,
+      "end": 133.899
+    },
+    {
+      "name": "verse",
+      "start": 133.899,
+      "end": 166.409
+    },
+    {
+      "name": "outro",
+      "start": 166.409,
+      "end": 179.0
+    },
+    {
+      "name": "silence",
+      "start": 179.0,
+      "end": 183.0
+    }
+  ],
+  "chord_events": [
+    {
+      "index": 0,
+      "start": 0.0,
+      "end": 1.263741,
+      "section": "silence",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": null,
+        "quality": "N",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "N",
+        "display_symbol": "N.C."
+      },
+      "roman_numeral": "",
+      "roman_numeral_confidence": 1.0,
+      "function": "other",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 1,
+      "start": 1.263741,
+      "end": 3.1228439999999997,
+      "section": "intro",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "F",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "F",
+        "display_symbol": "F"
+      },
+      "roman_numeral": "IV",
+      "roman_numeral_confidence": 1.0,
+      "function": "predominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 2,
+      "start": 3.122845,
+      "end": 4.074863,
+      "section": "intro",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "Eb",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "Eb",
+        "display_symbol": "Eb"
+      },
+      "roman_numeral": "bIII",
+      "roman_numeral_confidence": 0.75,
+      "function": "chromatic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 3,
+      "start": 4.074863,
+      "end": 5.073321,
+      "section": "intro",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "G",
+        "quality": "maj",
+        "bass": "D",
+        "extensions": [],
+        "original_symbol": "G/5",
+        "display_symbol": "G/D"
+      },
+      "roman_numeral": "V",
+      "roman_numeral_confidence": 1.0,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 4,
+      "start": 5.073321,
+      "end": 8.846564,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "C",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "C",
+        "display_symbol": "C"
+      },
+      "roman_numeral": "I",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 5,
+      "start": 8.846564,
+      "end": 12.503707,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "E",
+        "quality": "min",
+        "bass": "B",
+        "extensions": [],
+        "original_symbol": "E:min/5",
+        "display_symbol": "Em/B"
+      },
+      "roman_numeral": "iii",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic_substitute",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 6,
+      "start": 12.503707,
+      "end": 16.18407,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "C",
+        "quality": "7",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "C:7",
+        "display_symbol": "C7"
+      },
+      "roman_numeral": "V/IV",
+      "roman_numeral_confidence": 0.8999999999999999,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 7,
+      "start": 16.18407,
+      "end": 18.877585,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "F",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "F",
+        "display_symbol": "F"
+      },
+      "roman_numeral": "IV",
+      "roman_numeral_confidence": 1.0,
+      "function": "predominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 8,
+      "start": 18.877585,
+      "end": 19.759943,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "C",
+        "quality": "maj",
+        "bass": "E",
+        "extensions": [],
+        "original_symbol": "C/3",
+        "display_symbol": "C/E"
+      },
+      "roman_numeral": "I",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 9,
+      "start": 19.759943,
+      "end": 23.440306,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "D",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "D",
+        "display_symbol": "D"
+      },
+      "roman_numeral": "V/V",
+      "roman_numeral_confidence": 0.8999999999999999,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 10,
+      "start": 23.440306,
+      "end": 24.470647,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "G",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "G",
+        "display_symbol": "G"
+      },
+      "roman_numeral": "V",
+      "roman_numeral_confidence": 1.0,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 11,
+      "start": 24.470647,
+      "end": 25.321122,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "G",
+        "quality": "sus4",
+        "bass": "A",
+        "extensions": [
+          "2"
+        ],
+        "original_symbol": "G:sus4(2)/2",
+        "display_symbol": "Gsus4(2)/A"
+      },
+      "roman_numeral": "Vsus4",
+      "roman_numeral_confidence": 1.0,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 12,
+      "start": 25.321122,
+      "end": 27.190327999999997,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "G",
+        "quality": "maj",
+        "bass": "B",
+        "extensions": [],
+        "original_symbol": "G/3",
+        "display_symbol": "G/B"
+      },
+      "roman_numeral": "V",
+      "roman_numeral_confidence": 1.0,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 13,
+      "start": 27.190328,
+      "end": 29.024705,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "A",
+        "quality": "min",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "A:min",
+        "display_symbol": "Am"
+      },
+      "roman_numeral": "vi",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic_substitute",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 14,
+      "start": 29.024705,
+      "end": 30.824251,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "Ab",
+        "quality": "aug",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "Ab:aug",
+        "display_symbol": "Abaug"
+      },
+      "roman_numeral": "bVI+",
+      "roman_numeral_confidence": 0.75,
+      "function": "chromatic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 15,
+      "start": 30.824251,
+      "end": 32.600578,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "C",
+        "quality": "maj",
+        "bass": "G",
+        "extensions": [],
+        "original_symbol": "C/5",
+        "display_symbol": "C/G"
+      },
+      "roman_numeral": "I",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 16,
+      "start": 32.600578,
+      "end": 34.411733999999996,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "D",
+        "quality": "7",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "D:7",
+        "display_symbol": "D7"
+      },
+      "roman_numeral": "V/V",
+      "roman_numeral_confidence": 0.6,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 17,
+      "start": 34.411734,
+      "end": 36.234501,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "F",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "F",
+        "display_symbol": "F"
+      },
+      "roman_numeral": "IV",
+      "roman_numeral_confidence": 1.0,
+      "function": "predominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 18,
+      "start": 36.234501,
+      "end": 37.186519000000004,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "Eb",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "Eb",
+        "display_symbol": "Eb"
+      },
+      "roman_numeral": "bIII",
+      "roman_numeral_confidence": 0.75,
+      "function": "chromatic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 19,
+      "start": 37.186519,
+      "end": 38.126926999999995,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "G",
+        "quality": "maj",
+        "bass": "D",
+        "extensions": [],
+        "original_symbol": "G/5",
+        "display_symbol": "G/D"
+      },
+      "roman_numeral": "V",
+      "roman_numeral_confidence": 1.0,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 20,
+      "start": 38.126927,
+      "end": 41.88856,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "C",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "C",
+        "display_symbol": "C"
+      },
+      "roman_numeral": "I",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 21,
+      "start": 41.88856,
+      "end": 45.545702,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "E",
+        "quality": "min",
+        "bass": "B",
+        "extensions": [],
+        "original_symbol": "E:min/5",
+        "display_symbol": "Em/B"
+      },
+      "roman_numeral": "iii",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic_substitute",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 22,
+      "start": 45.545702,
+      "end": 49.168015,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "C",
+        "quality": "7",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "C:7",
+        "display_symbol": "C7"
+      },
+      "roman_numeral": "V/IV",
+      "roman_numeral_confidence": 0.8999999999999999,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 23,
+      "start": 49.168015,
+      "end": 51.87314,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "F",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "F",
+        "display_symbol": "F"
+      },
+      "roman_numeral": "IV",
+      "roman_numeral_confidence": 1.0,
+      "function": "predominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 24,
+      "start": 51.87314,
+      "end": 52.790328,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "C",
+        "quality": "maj",
+        "bass": "E",
+        "extensions": [],
+        "original_symbol": "C/3",
+        "display_symbol": "C/E"
+      },
+      "roman_numeral": "I",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 25,
+      "start": 52.790328,
+      "end": 56.412641,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "D",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "D",
+        "display_symbol": "D"
+      },
+      "roman_numeral": "V/V",
+      "roman_numeral_confidence": 0.8999999999999999,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 26,
+      "start": 56.412641,
+      "end": 57.306609,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "G",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "G",
+        "display_symbol": "G"
+      },
+      "roman_numeral": "V",
+      "roman_numeral_confidence": 1.0,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 27,
+      "start": 57.306609,
+      "end": 58.258628,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "G",
+        "quality": "sus4",
+        "bass": "A",
+        "extensions": [
+          "2"
+        ],
+        "original_symbol": "G:sus4(2)/2",
+        "display_symbol": "Gsus4(2)/A"
+      },
+      "roman_numeral": "Vsus4",
+      "roman_numeral_confidence": 1.0,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 28,
+      "start": 58.258628,
+      "end": 60.023344,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "G",
+        "quality": "maj",
+        "bass": "B",
+        "extensions": [],
+        "original_symbol": "G/3",
+        "display_symbol": "G/B"
+      },
+      "roman_numeral": "V",
+      "roman_numeral_confidence": 1.0,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 29,
+      "start": 60.023344,
+      "end": 61.822891,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "A",
+        "quality": "min",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "A:min",
+        "display_symbol": "Am"
+      },
+      "roman_numeral": "vi",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic_substitute",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 30,
+      "start": 61.822891,
+      "end": 63.634046999999995,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "Ab",
+        "quality": "aug",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "Ab:aug",
+        "display_symbol": "Abaug"
+      },
+      "roman_numeral": "bVI+",
+      "roman_numeral_confidence": 0.75,
+      "function": "chromatic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 31,
+      "start": 63.634047,
+      "end": 65.398764,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "C",
+        "quality": "maj",
+        "bass": "G",
+        "extensions": [],
+        "original_symbol": "C/5",
+        "display_symbol": "C/G"
+      },
+      "roman_numeral": "I",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 32,
+      "start": 65.398764,
+      "end": 67.23314,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "D",
+        "quality": "7",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "D:7",
+        "display_symbol": "D7"
+      },
+      "roman_numeral": "V/V",
+      "roman_numeral_confidence": 0.6,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 33,
+      "start": 67.23314,
+      "end": 69.10234600000001,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "F",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "F",
+        "display_symbol": "F"
+      },
+      "roman_numeral": "IV",
+      "roman_numeral_confidence": 1.0,
+      "function": "predominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 34,
+      "start": 69.102346,
+      "end": 70.080257,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "Eb",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "Eb",
+        "display_symbol": "Eb"
+      },
+      "roman_numeral": "bIII",
+      "roman_numeral_confidence": 0.75,
+      "function": "chromatic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 35,
+      "start": 70.080257,
+      "end": 71.01849,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "G",
+        "quality": "maj",
+        "bass": "D",
+        "extensions": [],
+        "original_symbol": "G/5",
+        "display_symbol": "G/D"
+      },
+      "roman_numeral": "V",
+      "roman_numeral_confidence": 1.0,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 36,
+      "start": 71.01849,
+      "end": 74.628696,
+      "section": "bridge",
+      "key_tonic": "A",
+      "key_mode": "major",
+      "chord": {
+        "root": "A",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "A",
+        "display_symbol": "A"
+      },
+      "roman_numeral": "I",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 37,
+      "start": 74.628696,
+      "end": 76.370192,
+      "section": "bridge",
+      "key_tonic": "A",
+      "key_mode": "major",
+      "chord": {
+        "root": "A",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "A",
+        "display_symbol": "A"
+      },
+      "roman_numeral": "I",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 38,
+      "start": 76.370192,
+      "end": 78.045663,
+      "section": "bridge",
+      "key_tonic": "A",
+      "key_mode": "major",
+      "chord": {
+        "root": "C#",
+        "quality": "min",
+        "bass": "G#",
+        "extensions": [],
+        "original_symbol": "C#:min/5",
+        "display_symbol": "C#m/G#"
+      },
+      "roman_numeral": "iii",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic_substitute",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 39,
+      "start": 78.045663,
+      "end": 79.71386600000001,
+      "section": "bridge",
+      "key_tonic": "A",
+      "key_mode": "major",
+      "chord": {
+        "root": "F#",
+        "quality": "min",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "F#:min",
+        "display_symbol": "F#m"
+      },
+      "roman_numeral": "vi",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic_substitute",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 40,
+      "start": 79.713866,
+      "end": 81.44375199999999,
+      "section": "bridge",
+      "key_tonic": "A",
+      "key_mode": "major",
+      "chord": {
+        "root": "A",
+        "quality": "maj",
+        "bass": "E",
+        "extensions": [],
+        "original_symbol": "A/5",
+        "display_symbol": "A/E"
+      },
+      "roman_numeral": "I",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 41,
+      "start": 81.443752,
+      "end": 83.10397900000001,
+      "section": "bridge",
+      "key_tonic": "A",
+      "key_mode": "major",
+      "chord": {
+        "root": "D",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "D",
+        "display_symbol": "D"
+      },
+      "roman_numeral": "IV",
+      "roman_numeral_confidence": 1.0,
+      "function": "predominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 42,
+      "start": 83.103979,
+      "end": 84.787426,
+      "section": "bridge",
+      "key_tonic": "A",
+      "key_mode": "major",
+      "chord": {
+        "root": "G",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "G",
+        "display_symbol": "G"
+      },
+      "roman_numeral": "bVII",
+      "roman_numeral_confidence": 0.75,
+      "function": "chromatic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 43,
+      "start": 84.787426,
+      "end": 85.474936,
+      "section": "bridge",
+      "key_tonic": "A",
+      "key_mode": "major",
+      "chord": {
+        "root": "A",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "A",
+        "display_symbol": "A"
+      },
+      "roman_numeral": "I",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 44,
+      "start": 85.474936,
+      "end": 86.183398,
+      "section": "bridge",
+      "key_tonic": "A",
+      "key_mode": "major",
+      "chord": {
+        "root": "A",
+        "quality": "maj",
+        "bass": "G#",
+        "extensions": [],
+        "original_symbol": "A/7",
+        "display_symbol": "A/G#"
+      },
+      "roman_numeral": "I",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 45,
+      "start": 86.183398,
+      "end": 86.815269,
+      "section": "bridge",
+      "key_tonic": "A",
+      "key_mode": "major",
+      "chord": {
+        "root": "A",
+        "quality": "maj",
+        "bass": "G",
+        "extensions": [],
+        "original_symbol": "A/b7",
+        "display_symbol": "A/G"
+      },
+      "roman_numeral": "I",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 46,
+      "start": 86.815269,
+      "end": 87.427993,
+      "section": "bridge",
+      "key_tonic": "A",
+      "key_mode": "major",
+      "chord": {
+        "root": "A",
+        "quality": "maj",
+        "bass": "F#",
+        "extensions": [],
+        "original_symbol": "A/6",
+        "display_symbol": "A/F#"
+      },
+      "roman_numeral": "I",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 47,
+      "start": 87.427993,
+      "end": 87.887535,
+      "section": "bridge",
+      "key_tonic": "A",
+      "key_mode": "major",
+      "chord": {
+        "root": "A",
+        "quality": "maj",
+        "bass": "F",
+        "extensions": [],
+        "original_symbol": "A/b6",
+        "display_symbol": "A/F"
+      },
+      "roman_numeral": "I",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 48,
+      "start": 87.887535,
+      "end": 88.282029,
+      "section": "bridge",
+      "key_tonic": "A",
+      "key_mode": "major",
+      "chord": {
+        "root": "A",
+        "quality": "maj",
+        "bass": "E",
+        "extensions": [],
+        "original_symbol": "A/5",
+        "display_symbol": "A/E"
+      },
+      "roman_numeral": "I",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 49,
+      "start": 88.282029,
+      "end": 89.930646,
+      "section": "bridge",
+      "key_tonic": "A",
+      "key_mode": "major",
+      "chord": {
+        "root": "A",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "A",
+        "display_symbol": "A"
+      },
+      "roman_numeral": "I",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 50,
+      "start": 89.930646,
+      "end": 91.614092,
+      "section": "bridge",
+      "key_tonic": "A",
+      "key_mode": "major",
+      "chord": {
+        "root": "C#",
+        "quality": "min",
+        "bass": "G#",
+        "extensions": [],
+        "original_symbol": "C#:min/5",
+        "display_symbol": "C#m/G#"
+      },
+      "roman_numeral": "iii",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic_substitute",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 51,
+      "start": 91.614092,
+      "end": 93.285929,
+      "section": "bridge",
+      "key_tonic": "A",
+      "key_mode": "major",
+      "chord": {
+        "root": "F#",
+        "quality": "min",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "F#:min",
+        "display_symbol": "F#m"
+      },
+      "roman_numeral": "vi",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic_substitute",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 52,
+      "start": 93.285929,
+      "end": 94.980986,
+      "section": "bridge",
+      "key_tonic": "A",
+      "key_mode": "major",
+      "chord": {
+        "root": "A",
+        "quality": "maj",
+        "bass": "E",
+        "extensions": [],
+        "original_symbol": "A/5",
+        "display_symbol": "A/E"
+      },
+      "roman_numeral": "I",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 53,
+      "start": 94.980986,
+      "end": 96.64121300000001,
+      "section": "bridge",
+      "key_tonic": "A",
+      "key_mode": "major",
+      "chord": {
+        "root": "D",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "D",
+        "display_symbol": "D"
+      },
+      "roman_numeral": "IV",
+      "roman_numeral_confidence": 1.0,
+      "function": "predominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 54,
+      "start": 96.641213,
+      "end": 98.34787899999999,
+      "section": "bridge",
+      "key_tonic": "A",
+      "key_mode": "major",
+      "chord": {
+        "root": "G",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "G",
+        "display_symbol": "G"
+      },
+      "roman_numeral": "bVII",
+      "roman_numeral_confidence": 0.75,
+      "function": "chromatic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 55,
+      "start": 98.347879,
+      "end": 99.03286800000001,
+      "section": "bridge",
+      "key_tonic": "A",
+      "key_mode": "major",
+      "chord": {
+        "root": "C",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "C",
+        "display_symbol": "C"
+      },
+      "roman_numeral": "bIII",
+      "roman_numeral_confidence": 0.75,
+      "function": "chromatic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 56,
+      "start": 99.032868,
+      "end": 99.67141699999999,
+      "section": "bridge",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "C",
+        "quality": "maj",
+        "bass": "B",
+        "extensions": [],
+        "original_symbol": "C/7",
+        "display_symbol": "C/B"
+      },
+      "roman_numeral": "I",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 57,
+      "start": 99.671417,
+      "end": 100.28674600000001,
+      "section": "bridge",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "C",
+        "quality": "maj",
+        "bass": "A",
+        "extensions": [],
+        "original_symbol": "C/6",
+        "display_symbol": "C/A"
+      },
+      "roman_numeral": "I",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 58,
+      "start": 100.286746,
+      "end": 100.960124,
+      "section": "bridge",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "C",
+        "quality": "maj",
+        "bass": "G",
+        "extensions": [],
+        "original_symbol": "C/5",
+        "display_symbol": "C/G"
+      },
+      "roman_numeral": "I",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 59,
+      "start": 100.960124,
+      "end": 101.37808299999999,
+      "section": "bridge",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "C",
+        "quality": "maj",
+        "bass": "E",
+        "extensions": [],
+        "original_symbol": "C/3",
+        "display_symbol": "C/E"
+      },
+      "roman_numeral": "I",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 60,
+      "start": 101.378083,
+      "end": 101.830873,
+      "section": "bridge",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "C",
+        "quality": "maj",
+        "bass": "D",
+        "extensions": [],
+        "original_symbol": "C/2",
+        "display_symbol": "C/D"
+      },
+      "roman_numeral": "I",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 61,
+      "start": 101.830873,
+      "end": 105.48801499999999,
+      "section": "verse_(instrumental)",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "C",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "C",
+        "display_symbol": "C"
+      },
+      "roman_numeral": "I",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 62,
+      "start": 105.488015,
+      "end": 108.994229,
+      "section": "verse_(instrumental)",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "E",
+        "quality": "min",
+        "bass": "B",
+        "extensions": [],
+        "original_symbol": "E:min/5",
+        "display_symbol": "Em/B"
+      },
+      "roman_numeral": "iii",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic_substitute",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 63,
+      "start": 108.994229,
+      "end": 112.628151,
+      "section": "verse_(instrumental)",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "C",
+        "quality": "7",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "C:7",
+        "display_symbol": "C7"
+      },
+      "roman_numeral": "V/IV",
+      "roman_numeral_confidence": 0.8999999999999999,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 64,
+      "start": 112.628151,
+      "end": 115.240396,
+      "section": "verse_(instrumental)",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "F",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "F",
+        "display_symbol": "F"
+      },
+      "roman_numeral": "IV",
+      "roman_numeral_confidence": 1.0,
+      "function": "predominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 65,
+      "start": 115.240396,
+      "end": 116.087925,
+      "section": "verse_(instrumental)",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "C",
+        "quality": "maj",
+        "bass": "E",
+        "extensions": [],
+        "original_symbol": "C/3",
+        "display_symbol": "C/E"
+      },
+      "roman_numeral": "I",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 66,
+      "start": 116.087925,
+      "end": 119.710238,
+      "section": "verse_(instrumental)",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "D",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "D",
+        "display_symbol": "D"
+      },
+      "roman_numeral": "V/V",
+      "roman_numeral_confidence": 0.8999999999999999,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 67,
+      "start": 119.710238,
+      "end": 120.627426,
+      "section": "verse_(instrumental)",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "G",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "G",
+        "display_symbol": "G"
+      },
+      "roman_numeral": "V",
+      "roman_numeral_confidence": 1.0,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 68,
+      "start": 120.627426,
+      "end": 121.451734,
+      "section": "verse_(instrumental)",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "G",
+        "quality": "sus4",
+        "bass": "A",
+        "extensions": [
+          "2"
+        ],
+        "original_symbol": "G:sus4(2)/2",
+        "display_symbol": "Gsus4(2)/A"
+      },
+      "roman_numeral": "Vsus4",
+      "roman_numeral_confidence": 1.0,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 69,
+      "start": 121.451734,
+      "end": 123.297721,
+      "section": "verse_(instrumental)",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "G",
+        "quality": "maj",
+        "bass": "B",
+        "extensions": [],
+        "original_symbol": "G/3",
+        "display_symbol": "G/B"
+      },
+      "roman_numeral": "V",
+      "roman_numeral_confidence": 1.0,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 70,
+      "start": 123.297721,
+      "end": 125.039217,
+      "section": "verse_(instrumental)",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "A",
+        "quality": "min",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "A:min",
+        "display_symbol": "Am"
+      },
+      "roman_numeral": "vi",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic_substitute",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 71,
+      "start": 125.039217,
+      "end": 126.827154,
+      "section": "verse_(instrumental)",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "Ab",
+        "quality": "aug",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "Ab:aug",
+        "display_symbol": "Abaug"
+      },
+      "roman_numeral": "bVI+",
+      "roman_numeral_confidence": 0.75,
+      "function": "chromatic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 72,
+      "start": 126.827154,
+      "end": 128.60348,
+      "section": "verse_(instrumental)",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "C",
+        "quality": "maj",
+        "bass": "G",
+        "extensions": [],
+        "original_symbol": "C/5",
+        "display_symbol": "C/G"
+      },
+      "roman_numeral": "I",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 73,
+      "start": 128.60348,
+      "end": 130.29853699999998,
+      "section": "verse_(instrumental)",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "D",
+        "quality": "7",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "D:7",
+        "display_symbol": "D7"
+      },
+      "roman_numeral": "V/V",
+      "roman_numeral_confidence": 0.6,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 74,
+      "start": 130.298537,
+      "end": 132.156133,
+      "section": "verse_(instrumental)",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "F",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "F",
+        "display_symbol": "F"
+      },
+      "roman_numeral": "IV",
+      "roman_numeral_confidence": 1.0,
+      "function": "predominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 75,
+      "start": 132.156133,
+      "end": 133.03849200000002,
+      "section": "verse_(instrumental)",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "Eb",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "Eb",
+        "display_symbol": "Eb"
+      },
+      "roman_numeral": "bIII",
+      "roman_numeral_confidence": 0.75,
+      "function": "chromatic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 76,
+      "start": 133.038492,
+      "end": 133.89763,
+      "section": "verse_(instrumental)",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "G",
+        "quality": "maj",
+        "bass": "D",
+        "extensions": [],
+        "original_symbol": "G/5",
+        "display_symbol": "G/D"
+      },
+      "roman_numeral": "V",
+      "roman_numeral_confidence": 1.0,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 77,
+      "start": 133.89763,
+      "end": 137.577993,
+      "section": "verse_(instrumental)",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "C",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "C",
+        "display_symbol": "C"
+      },
+      "roman_numeral": "I",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 78,
+      "start": 137.577993,
+      "end": 141.23513599999998,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "E",
+        "quality": "min",
+        "bass": "B",
+        "extensions": [],
+        "original_symbol": "E:min/5",
+        "display_symbol": "Em/B"
+      },
+      "roman_numeral": "iii",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic_substitute",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 79,
+      "start": 141.235136,
+      "end": 144.811009,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "C",
+        "quality": "7",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "C:7",
+        "display_symbol": "C7"
+      },
+      "roman_numeral": "V/IV",
+      "roman_numeral_confidence": 0.8999999999999999,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 80,
+      "start": 144.811009,
+      "end": 147.51613300000002,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "F",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "F",
+        "display_symbol": "F"
+      },
+      "roman_numeral": "IV",
+      "roman_numeral_confidence": 1.0,
+      "function": "predominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 81,
+      "start": 147.516132,
+      "end": 148.398491,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "C",
+        "quality": "maj",
+        "bass": "E",
+        "extensions": [],
+        "original_symbol": "C/3",
+        "display_symbol": "C/E"
+      },
+      "roman_numeral": "I",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 82,
+      "start": 148.398492,
+      "end": 152.009195,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "D",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "D",
+        "display_symbol": "D"
+      },
+      "roman_numeral": "V/V",
+      "roman_numeral_confidence": 0.8999999999999999,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 83,
+      "start": 152.009195,
+      "end": 152.914773,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "G",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "G",
+        "display_symbol": "G"
+      },
+      "roman_numeral": "V",
+      "roman_numeral_confidence": 1.0,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 84,
+      "start": 152.914773,
+      "end": 153.831908,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "G",
+        "quality": "sus4",
+        "bass": null,
+        "extensions": [
+          "2"
+        ],
+        "original_symbol": "G:sus4(2)",
+        "display_symbol": "Gsus4(2)"
+      },
+      "roman_numeral": "Vsus4",
+      "roman_numeral_confidence": 1.0,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 85,
+      "start": 153.831908,
+      "end": 155.608287,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "G",
+        "quality": "maj",
+        "bass": "B",
+        "extensions": [],
+        "original_symbol": "G/3",
+        "display_symbol": "G/B"
+      },
+      "roman_numeral": "V",
+      "roman_numeral_confidence": 1.0,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 86,
+      "start": 155.608287,
+      "end": 157.37300399999998,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "A",
+        "quality": "min",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "A:min",
+        "display_symbol": "Am"
+      },
+      "roman_numeral": "vi",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic_substitute",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 87,
+      "start": 157.373004,
+      "end": 159.11450100000002,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "Ab",
+        "quality": "aug",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "Ab:aug",
+        "display_symbol": "Abaug"
+      },
+      "roman_numeral": "bVI+",
+      "roman_numeral_confidence": 0.75,
+      "function": "chromatic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 88,
+      "start": 159.114501,
+      "end": 160.94887699999998,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "C",
+        "quality": "maj",
+        "bass": "G",
+        "extensions": [],
+        "original_symbol": "C/5",
+        "display_symbol": "C/G"
+      },
+      "roman_numeral": "I",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 89,
+      "start": 160.948877,
+      "end": 162.748424,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "D",
+        "quality": "7",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "D:7",
+        "display_symbol": "D7"
+      },
+      "roman_numeral": "V/V",
+      "roman_numeral_confidence": 0.6,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 90,
+      "start": 162.748424,
+      "end": 164.5828,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "F",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "F",
+        "display_symbol": "F"
+      },
+      "roman_numeral": "IV",
+      "roman_numeral_confidence": 1.0,
+      "function": "predominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 91,
+      "start": 164.5828,
+      "end": 165.476768,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "Eb",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "Eb",
+        "display_symbol": "Eb"
+      },
+      "roman_numeral": "bIII",
+      "roman_numeral_confidence": 0.75,
+      "function": "chromatic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 92,
+      "start": 165.476768,
+      "end": 166.34751699999998,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "G",
+        "quality": "maj",
+        "bass": "D",
+        "extensions": [],
+        "original_symbol": "G/5",
+        "display_symbol": "G/D"
+      },
+      "roman_numeral": "V",
+      "roman_numeral_confidence": 1.0,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 93,
+      "start": 166.347517,
+      "end": 169.88856,
+      "section": "verse",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "A",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "A",
+        "display_symbol": "A"
+      },
+      "roman_numeral": "V/ii",
+      "roman_numeral_confidence": 0.6,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 94,
+      "start": 169.88856,
+      "end": 171.711326,
+      "section": "outro",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "F",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "F",
+        "display_symbol": "F"
+      },
+      "roman_numeral": "IV",
+      "roman_numeral_confidence": 1.0,
+      "function": "predominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 95,
+      "start": 171.711326,
+      "end": 172.651734,
+      "section": "outro",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "Eb",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "Eb",
+        "display_symbol": "Eb"
+      },
+      "roman_numeral": "bIII",
+      "roman_numeral_confidence": 0.75,
+      "function": "chromatic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 96,
+      "start": 172.651734,
+      "end": 173.754682,
+      "section": "outro",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "G",
+        "quality": "maj",
+        "bass": "D",
+        "extensions": [],
+        "original_symbol": "G/5",
+        "display_symbol": "G/D"
+      },
+      "roman_numeral": "V",
+      "roman_numeral_confidence": 1.0,
+      "function": "dominant",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 97,
+      "start": 173.754682,
+      "end": 178.838689,
+      "section": "outro",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": "C",
+        "quality": "maj",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "C",
+        "display_symbol": "C"
+      },
+      "roman_numeral": "I",
+      "roman_numeral_confidence": 1.0,
+      "function": "tonic",
+      "source_field": "annotations[namespace=chord].data"
+    },
+    {
+      "index": 98,
+      "start": 178.838689,
+      "end": 183.01387799999998,
+      "section": "outro",
+      "key_tonic": "C",
+      "key_mode": "major",
+      "chord": {
+        "root": null,
+        "quality": "N",
+        "bass": null,
+        "extensions": [],
+        "original_symbol": "N",
+        "display_symbol": "N.C."
+      },
+      "roman_numeral": "",
+      "roman_numeral_confidence": 1.0,
+      "function": "other",
+      "source_field": "annotations[namespace=chord].data"
+    }
+  ],
+  "sources": [
+    {
+      "dataset": "isophonics-beatles-jams",
+      "file": "/home/user/competitive-programming-template/beatles-chordbook/data/raw/something.jams",
+      "retrieved": "2026-08-21",
+      "license": "ISC-style permissive license (marl/jams-data), underlying annotations by C4DM/Isophonics",
+      "url": "https://raw.githubusercontent.com/marl/jams-data/master/datasets/Isophonics/The%20Beatles/11_-_Abbey_Road/02_-_Something.jams"
+    }
+  ]
+}
